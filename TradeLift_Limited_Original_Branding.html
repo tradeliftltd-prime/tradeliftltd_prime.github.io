@@ -536,7 +536,7 @@ window.adminSignIn = async function () {
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import { getFirestore, collection, addDoc, getDocs, getDoc, setDoc, updateDoc, deleteDoc, doc, query, orderBy, where, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, updateProfile, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, updateProfile, onAuthStateChanged, signOut, deleteUser as fbDeleteUser } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -804,6 +804,17 @@ window.deleteUser = async function (id) {
     loadPendingSellers();
   } catch (e) { console.error(e); toast("Could not delete. Are you signed in as admin?"); }
 };
+  onAuthStateChanged(auth, async (user) => {
+  if (!user) return;
+  try {
+    const snap = await getDoc(doc(db, "users", user.uid));
+    const isNew = Date.now() - new Date(user.metadata.creationTime).getTime() < 120000;
+    if (!snap.exists() && !isNew) {
+      try { await fbDeleteUser(user); } catch (e) { await signOut(auth); }
+      alert("This account was deleted. Please create a new account.");
+    }
+  } catch (e) { console.error(e); }
+});
 /* ---- admin ---- */
 async function loadPendingSellers() {
   const box = $("pendingSellers");
