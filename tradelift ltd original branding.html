@@ -1,0 +1,2116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#062b1d">
+<title>TradeLift Limited</title>
+<style>
+:root{--deep:#062b1d;--green:#07864f;--mint:#43dda0;--bg:#f4f8f5;--ink:#14291f;--muted:#66766d;--line:#e0eae3;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px Arial,Helvetica,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.top{background:var(--deep);color:white;position:sticky;top:0;z-index:5}.wrap{max-width:1180px;width:calc(100% - 32px);margin:auto}.bar{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:.5px;font-size:21px}.brand span{color:var(--mint)}.brand small{display:block;font-size:9px;letter-spacing:3px;text-align:center}.nav{display:flex;gap:18px}.nav button,.iconbtn{border:0;background:none;color:#e9f5ee}.nav button.active{color:var(--mint);font-weight:bold}.join,.primary{border:0;border-radius:10px;background:var(--green);color:white;padding:11px 16px;font-weight:bold}.hero{background:linear-gradient(115deg,#062b1d,#087b4b);color:white;padding:54px 0}.heroGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}.eyebrow{color:#80edb8;letter-spacing:2px;font-weight:bold;font-size:12px}.hero h1{font-size:clamp(36px,5vw,56px);line-height:1.05;margin:14px 0}.hero h1 span{color:var(--mint)}.hero p{color:#d5e9dd;line-height:1.7;max-width:560px}.featureGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature{background:#ffffff18;border:1px solid #ffffff25;border-radius:15px;padding:18px}.feature b{display:block;margin:7px 0}.feature small{color:#d5e9dd}.content{padding:32px 0 70px}.sectionHead{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.sectionHead h2{margin:0 0 5px;font-size:27px}.muted{color:var(--muted)}.search{display:flex;align-items:center;gap:10px;background:white;border:1px solid var(--line);border-radius:12px;padding:12px 15px;margin:24px 0 14px}.search input{border:0;outline:0;width:100%}.chips{display:flex;gap:8px;overflow:auto;padding:4px 0 12px}.chip{border:1px solid var(--line);background:white;border-radius:30px;padding:9px 15px;white-space:nowrap}.chip.active{background:var(--green);color:white;border-color:var(--green)}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:14px}.card{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden}.photo{height:145px;background:#e8f4ec;display:grid;place-items:center;font-size:60px}.productBody{padding:15px}.price{color:var(--green);font-size:19px;font-weight:bold;margin:8px 0}.small{font-size:12px}.wide{width:100%;padding:11px;border:0;border-radius:9px;background:#e6f5ec;color:#087346;font-weight:bold;margin-top:12px}.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:22px;margin-top:22px;max-width:760px}.field{width:100%;border:1px solid #d7e3da;border-radius:10px;padding:12px;background:white;margin:6px 0 12px}.label{font-weight:bold;font-size:13px}.row{display:flex;gap:10px}.row>*{flex:1}.notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#14291f;color:white;padding:13px 18px;border-radius:12px;z-index:20;max-width:90%;box-shadow:0 8px 30px #0003}.hidden{display:none!important}.chatbox{display:grid;grid-template-columns:220px 1fr;min-height:320px;border:1px solid var(--line);border-radius:14px;overflow:hidden}.chatlist{background:#f4f8f5;padding:12px;border-right:1px solid var(--line)}.chatmain{padding:15px;display:flex;flex-direction:column}.bubble{background:#e8f5ed;border-radius:13px;padding:10px 13px;max-width:80%;margin:7px 0}.bubble.me{background:#087b4b;color:white;align-self:flex-end}.chatInput{display:flex;gap:8px;margin-top:auto;padding-top:15px}.chatInput input{flex:1;min-width:0;border:1px solid var(--line);border-radius:9px;padding:10px}.footer{background:var(--deep);color:#d5e9dd;padding:28px 0}.modalBg{position:fixed;inset:0;background:#00170fcc;z-index:15;display:grid;place-items:center;padding:15px}.modal{background:white;border-radius:17px;padding:23px;width:min(470px,100%);max-height:90vh;overflow:auto}.role{display:block;width:100%;text-align:left;padding:13px;margin:8px 0;border:1px solid var(--line);border-radius:10px;background:white}.role.selected{border:2px solid var(--green);background:#eaf7ef}.mobileNav{display:none}
+@media(max-width:800px){.nav{display:none}.heroGrid{grid-template-columns:1fr}.products{grid-template-columns:repeat(2,1fr)}.mobileNav{display:flex;position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid var(--line);justify-content:space-around;padding:10px 2px;z-index:8}.mobileNav button{border:0;background:none;font-size:11px;color:var(--muted)}.mobileNav button.active{color:var(--green);font-weight:bold}}
+@media(max-width:520px){.products{grid-template-columns:1fr 1fr;gap:9px}.photo{height:105px;font-size:44px}.productBody{padding:11px}.productBody b{font-size:13px}.price{font-size:16px}.hero{padding:38px 0}.chatbox{grid-template-columns:1fr}.chatlist{display:none}.row{display:block}}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.5s ease-in-out}
+.slide.active{opacity:1;background-color:paleblue}
+#loginScreen h1, #loginScreen p, #loginScreen label, #loginScreen a{color:#fff !important;text-shadow:0 1px 6px rgba(0,0,0,.9)}
+
+.welcome-write {
+  display: none
+}
+#loginScreen div:has(> h1) {
+  background: rgba(0,0,0,.25) !important;
+  backdrop-filter: none !important;
+  padding: 24px !important;
+  border-radius: 16px !important;
+  position: relative !important;
+  z-index: 5 !important;
+}
+#loginScreen h1,
+#loginScreen p,
+#loginScreen .label {
+  color: #fff !important;
+  text-shadow: 0 2px 6px rgba(0,0,0,.9) !important;
+}
+#loginScreen .field {
+  background: rgba(255,255,255,.92) !important;
+  color: #111 !important;
+}
+.tlBadge{display:inline-block;min-width:18px;height:18px;line-height:18px;padding:0 5px;margin-left:6px;border-radius:9px;background:#e53935;color:#fff;font-size:11px;font-weight:700;text-align:center;vertical-align:middle;animation:tlPop .4s ease}
+@keyframes tlPop{0%{transform:scale(0)}70%{transform:scale(1.3)}100%{transform:scale(1)}}
+
+</style>
+</head>
+<body>
+  
+<section id="loginScreen" style="position:relative;overflow:hidden;min-height:100vh;background:radial-gradient(circle at 80% 15%,#0b7048 0,#062b1d 48%,#041b13 100%);display:grid;place-items:center;padding:24px;color:white">
+<div class="slide active" style="background-image:url('https://i.pinimg.com/1200x/05/c4/ec/05c4ecb686447df9fd3267187e91edcc.jpg')"></div>
+<div class="slide" style="background-image:url('https://i.pinimg.com/1200x/12/d3/e6/12d3e661c30b3ddc19d5f80c1b50963a.jpg')"></div>
+<div class="slide" style="background-image:url('https://i.pinimg.com/736x/c1/59/de/c159dec784aaf8db567015267e457eec.jpg')"></div>
+<div class="slide" style="background-image:url('https://i.pinimg.com/1200x/e2/f6/50/e2f65043eb93f23a0e3419b678bf4edd.jpg')"></div>
+<div style="position:absolute;inset:0;background:rgba(0,0,0,.25)"></div>
+<div style="position:absolute;left:5%;top:8%;z-index:1;color:#fff;font-family:Georgia,'Times New Roman',serif;text-shadow:0 3px 12px rgba(0,0,0,.5)">
+  <div style="font-size:clamp(1.3rem,3.5vw,2.2rem);font-weight:800;line-height:1.1">Welcome to<br>TradeLift Limited</div>
+  <div style="font-size:clamp(.85rem,2vw,1.1rem);margin-top:6px">Quality products for every day</div>
+</div>
+<div style="position:relative;z-index:2;width:min(440px,100%);background:rgba(255,255,255,.15);backdrop-filter:blur(6px);padding:22px;border-radius:16px"></div>
+    <div style="text-align:center;margin-bottom:25px">
+      <div style="display:inline-grid;place-items:center;width:58px;height:58px;border-radius:17px;background:#0b9c60;font-size:28px;margin-bottom:12px">↗</div>
+      <div style="font-size:29px;font-weight:900;letter-spacing:.5px">TRADE<span style="color:#43dda0">LIFT</span></div>
+      <div style="font-size:10px;letter-spacing:4px;margin-top:3px;color:#d4eee0">LIMITED</div>
+      <p style="color:#c8e2d4;margin-top:13px">Buy • Sell</p>
+    </div>
+    <div style="background:rgba(15,23,42,.92);color:#fff;border-radius:22px;padding:27px;box-shadow:0 25px 80px #0005">
+      <h1 style="color:#fff;font-size:28px;font-weight:800;margin:0 0 7px;text-shadow:0 2px 8px rgba(0,0,0,.8)">Welcome back</h1>
+      <p style="color:#e8f5ee;margin:0 0 20px;font-size:14px">Sign in to continue to the TradeLift marketplace.</p>
+      <label class="label" for="loginRole">Account type</label>
+      <select class="field" id="loginRole">
+        <option value="Buyer">Buyer</option>
+        <option value="Seller">Seller</option>
+                <option value="Administrator">Administrator</option>
+      </select>
+      <label class="label" for="loginEmail">Email address</label>
+      <input class="field" id="loginEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <label class="label" for="loginPhone">Phone number</label>
+      <input class="field" id="loginPhone" type="tel" autocomplete="tel" placeholder="07XX XXX XXX" required>
+      <label class="label" for="loginPassword">Password</label>
+      <input class="field" id="loginPassword" type="password" autocomplete="current-password" placeholder="Enter your password">
+      <div id="loginError" style="display:none;color:#b42318;font-size:13px;margin:2px 0 10px"></div>
+      <button class="primary" style="width:100%;padding:13px" onclick="signIn()">Sign in</button>
+      <div style="text-align:center;color:#66766d;font-size:13px;margin:17px 0 10px">New to TradeLift?</div>
+      <button style="width:100%;padding:12px;border:1px solid #07864f;background:white;color:#087346;border-radius:10px;font-weight:bold" onclick="openRegister()">Create an account</button>
+      <p style="font-size:11px;line-height:1.5;color:#718077;margin:17px 0 0">Account security: TradeLift Limited uses verified sign-in for account access. Complete the secure authentication connection before accepting real passwords or granting administrator access.</p>
+<div style="text-align:center; margin-top:14px; font-size:13px; color:#fff; text-shadow:0 1px 3px rgba(0,0,0,.6);">
+  <a href="#" onclick="openInfo('about');return false;" style="color:#fff; margin:0 6px; text-decoration:none;">About Us</a>
+  <a href="#" onclick="openInfo('contact');return false;" style="color:#fff; margin:0 6px; text-decoration:none;">Contact Us</a>
+  <a href="#" onclick="openInfo('terms');return false;" style="color:#fff; margin:0 6px; text-decoration:none;">Terms and Conditions</a>
+  <a href="#" onclick="openInfo('privacy');return false;" style="color:#fff; margin:0 6px; text-decoration:none;">Privacy Policy</a>
+  <div style="margin-top:8px; font-size:12px;">© 2026 TradeLift Limited. All rights reserved.</div>
+<div style="margin-top:6px; font-size:12px;">
+   Email: <a href="mailto:tradelift54@gmail.com" style="color:#fff; text-decoration:underline;">tradelift54@gmail.com</a>
+</div>
+</div>
+
+    </div>
+    <div style="text-align:center;color:#c8e2d4;font-size:11px;margin-top:18px">© <span id="loginYear"></span> TRADELIFT LIMITED</div>
+  </div>
+</section>
+<div id="appShell" class="hidden">
+<header class="top"><div class="wrap bar">
+  <div class="brand">TRADE<span>LIFT</span><small>LIMITED</small></div>
+  <nav class="nav" id="desktopNav">
+    <button class="active" data-tab="market">Marketplace</button><button data-tab="sell">Sell</button><button data-tab="chat">Messages</button><button data-tab="admin">Admin</button>
+  </nav>
+<button class="join" onclick="logoutUser()">Sign out</button>
+<div style="position:relative;display:inline-block;margin-left:8px;">
+  <button onclick="var m=document.getElementById('menu');m.style.display=(m.style.display==='block')?'none':'block';" style="background:none;border:none;color:#fff;font-size:28px;cursor:pointer;">⋮</button>
+  <div id="menu" style="display:none;position:absolute;right:0;top:100%;background:#fff;min-width:160px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.3);z-index:9999;">
+<a href="#" onclick="openPage('Profile');return false;" style="display:block;padding:12px 16px;color:#222;text-decoration:none;">Profile</a>
+<a href="#" onclick="openPage('My orders');return false;" style="display:block;padding:12px 16px;color:#222;text-decoration:none;">My orders</a>
+<a href="#" onclick="openPage('Settings');return false;" style="display:block;padding:12px 16px;color:#222;text-decoration:none;">Settings</a>
+<a href="#" onclick="openPage('Help');return false;" style="display:block;padding:12px 16px;color:#222;text-decoration:none;">Help</a>
+<a id="tlMyListings" href="#" onclick="openPage('My listings');return false;" style="display:block;padding:12px 16px;color:#222;text-decoration:none;">My listings</a>
+<a href="#" onclick="openPage('Saved items');return false;" style="display:block;padding:12px 16px;color:#222;text-decoration:none;">Saved items</a>
+<a href="#" onclick="openPage('Notifications');return false;" style="display:block;padding:12px 16px;color:#222;text-decoration:none;">Notifications</a>
+<a href="#" onclick="openPage('Terms & Privacy');return false;" style="display:block;padding:12px 16px;color:#222;text-decoration:none;">Terms &amp; Privacy</a>
+      </div>
+</div>
+  </div></header>
+<section class="hero"><div class="wrap heroGrid">
+  <div><div class="eyebrow">KENYA'S BUSINESS MARKETPLACE</div><h1>Buy. Sell. Grow.<br><span>Together.</span></h1><p>Discover products, connect with businesses and grow your market from one place. TradeLift brings buyers and sellers together across Kenya.</p><button class="primary" onclick="showTab('market')">Explore marketplace →</button></div>
+
+  <div class="featureGrid"><div class="feature"><div>🛒</div><b>Buy products</b><small>Find competitive prices</small></div><div class="feature"><div>🏪</div><b>Sell products</b><small>Reach more customers</small></div><div class="feature"><div>📦</div><b>More products</b><small>Discover great deals</small></div><div class="feature"><div>💬</div><b>Chat directly</b><small>Connect with sellers</small></div></div>
+</div></section>
+<main class="wrap content">
+  <div class="sectionHead"><div><h2 id="heading">Explore marketplace</h2><div class="muted">Products and business connections across Kenya</div></div><div><button class="primary" onclick="showTab('sell')">＋ Post a product</button> <button class="primary" onclick="showTab('chat')">Messages</button></div></div>
+  <section id="market">
+    <div class="search">⌕ <input id="search" placeholder="Search products or businesses..." oninput="renderProducts()"></div>
+    <div class="chips" id="chips"></div><div class="products" id="products"></div>
+  </section>
+  <section id="sell" class="hidden">
+    <div class="panel"><h3>Become a seller</h3><p class="muted">Submit your business details for review. Both authorised administrators must approve your application before you can publish products.</p>
+      <button class="primary" onclick="openRegister('Seller')">Apply for seller approval</button>
+      <hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
+      <h3>Post a product (approved sellers)</h3><p class="muted small">Complete the product details below. Only approved seller accounts can publish products.</p>
+      <label class="label">Product name</label><input class="field" id="pname" placeholder="e.g. Fresh tomatoes">
+      <div class="row"><div><label class="label">Category</label><select class="field" id="pcat"><option>Agriculture</option><option>Electronics</option><option>Building</option><option>Food &amp; household</option><option>Fashion</option><option>Stationery</option><option>Other</option></select></div><div><label class="label">Price (KSh)</label><input class="field" id="pprice" type="number" min="1" placeholder="Price"></div></div>
+      <div class="row"><div><label class="label">Quantity available</label><input class="field" id="pqty" type="number" min="0" placeholder="Quantity"></div><div><label class="label">Unit</label><input class="field" id="punit" placeholder="e.g. per kg"></div></div>
+      <label class="label">County / location</label><input class="field" id="plocation" placeholder="e.g. Nairobi">
+      <label class="label">Description</label><textarea class="field" id="pdesc" rows="3" placeholder="Describe the product, quality and delivery details"></textarea>
+      <label class="label">Product photo</label><input class="field" type="file" accept="image/*" id="pimage">
+      <button class="primary" onclick="saveProduct()">Save product details</button>
+    </div>
+  </section>
+<section id="chat" class="hidden">
+<style>@media(max-width:520px){.chatlist{display:block!important;border-right:0;border-bottom:1px solid var(--line)}}
+.menu-wrap { position: relative; margin-left: 8px; }
+#menuBtn { background: none; border: none; color: #fff; font-size: 28px; cursor: pointer; }
+.menu {
+  display: none;
+  position: absolute; right: 0; top: 100%;
+  background: #fff; min-width: 160px;
+  border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,.3);
+  z-index: 100;
+}
+.menu.open { display: block; }
+.menu a { display: block; padding: 12px 16px; color: #222; text-decoration: none; }
+</style>
+<div class="panel" style="max-width:none"><h3>Messages</h3>
+<p class="muted small">Only you, the other person and TradeLift administrators can see these messages. Administrators may review chats for safety and disputes.</p>
+<div class="chatbox">
+<aside class="chatlist"><b>Conversations</b><div id="chatList"></div></aside>
+<div class="chatmain"><b id="chatTitle">Select a conversation</b>
+<div id="chatMsgs" style="flex:1;overflow:auto;display:flex;flex-direction:column"></div>
+<div class="chatInput"><input id="chatText" placeholder="Write a message..." onkeydown="if(event.key==='Enter')sendChat()"><button class="primary" onclick="sendChat()">Send</button></div>
+</div></div></div>
+</section>
+    <section id="admin" class="hidden"><div class="panel"><h3>Administrator sign in</h3><p class="muted">Restricted area for the two authorised administrators. Use secure, separately verified accounts. Do not share a password between administrators.</p><label class="label"> work.<label class="label">Administrator email</label>
+<input class="field" id="adminEmail" type="email" placeholder="admin@example.com">
+<label class="label">Password</label>
+<input class="field" id="adminPassword" type="password" placeholder="Password">
+<button class="primary" onclick="adminSignIn()">Sign in</button>
+<div id="adminStatus"
+ class="small muted"></div><div id="adminPanel" class="hidden">
+  <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+  <h4>All products</h4>
+  <div id="adminProducts"></div> <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+<h4>Users (buyers & sellers)</h4>
+<input class="field" id="userSearch" placeholder="Search name, email or phone" oninput="saveUser()">
+<select class="field" id="userRoleFilter" onchange="saveUser()">
+  <option value="">All</option><option>Buyer</option><option>Seller</option>
+</select>
+<div id="adminUsers" style="overflow-x:auto"></div> 
+</div><hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><h4>Admin controls planned</h4><ul class="muted"><li>Review seller applications</li><li>Record two independent approvals</li><li>Review product listings</li><li>Review chats with user disclosure and audit logs</li><li>View orders and commission reconciliation</li></ul></div></section>
+  <section class="panel" style="max-width:none"><h3>TradeLift commission</h3><p class="muted">Platform commission is 5% of the successfully paid order amount. Intended recipient: <b>0791933387</b>.</p><div class="row"><div><label class="label">Sale amount (KSh)</label><input class="field" id="sale" type="number" min="0" value="10000" oninput="calcFee()"></div><div><label class="label">Commission (5%)</label><input class="field" id="fee" readonly value="500"></div><div><label class="label">Seller net</label><input class="field" id="net" readonly value="9500"></div></div><p class="small muted">Illustration only. Actual payment splitting/transfers require verified M-Pesa or other payment-provider integration. Confirm the legal treatment of this 9% platform fee with a qualified Kenyan adviser before launch.</p></section>
+</main>
+<footer class="footer"><div class="wrap" style="display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap"><div><b>TRADELIFT LIMITED</b><div class="small">Buy • Sell</div><div class="small" style="margin-top:6px;">Email: <a href="mailto:tradelift54@gmail.com" style="color:#fff;">tradelift54@gmail.com</a></div></div><div class="small">© <span id="year"></span> TradeLift Limited. All rights reserved.</div></div></footer>
+<nav class="mobileNav"><button class="active" data-tab="market">🛍️<br>Market</button><button data-tab="sell">🏪<br>Sell</button><button data-tab="chat">💬<br>Chat</button><button data-tab="admin">🔐<br>Admin</button></nav>
+</div><div id="modal" class="modalBg hidden" onclick="if(event.target===this)closeRegister()"><div class="modal"><div style="display:flex;justify-content:space-between;align-items:center"><h2>Create account</h2><button onclick="closeRegister()" style="border:0;background:none;font-size:25px">×</button></div><p class="muted">Choose how you want to use TradeLift.</p><div id="roles"><button class="role selected" data-role="Buyer" onclick="chooseRole(this)">🛒 <b>Buyer</b><div class="small muted">Browse products and contact sellers</div></button><button class="role" data-role="Seller" onclick="chooseRole(this)">🏪 <b>Seller</b><div class="small muted">Apply for approval from both administrators</div></button></div><label class="label" for="regName">Full name *</label><input class="field" id="regName" autocomplete="name" placeholder="Your full name" required><label class="label" for="regPhone">Phone number *</label><input class="field" id="regPhone" type="tel" autocomplete="tel" placeholder="07XX XXX XXX" required><label class="label" for="regEmail">Email address *</label><input class="field" id="regEmail" type="email" autocomplete="email" placeholder="you@example.com" required><label class="label" for="regPassword">Password *</label><input class="field" id="regPassword" type="password" autocomplete="new-password" placeholder="Create a password" required><label class="label" for="regConfirmPassword">Confirm password *</label><input class="field" id="regConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm your password" required><label class="label">Business name (optional for sellers)</label><input class="field" id="regBusiness" placeholder="Business name"><p class="small muted">Your registration details will be checked by TradeLift Limited. Seller accounts require administrator approval before listing products.</p>
+
+<div id="termsBox" style="font-size:13px; line-height:1.6; margin:10px 0; max-height:120px; overflow:hidden;">
+<h3 style="margin:0 0 10px;">TradeLift Terms and Conditions</h3>
+
+<h4 style="margin:12px 0 4px;">1. About TradeLift</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>TradeLift is an online marketplace that connects buyers and sellers.</li>
+  <li>It currently runs as a website and may add more features later.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">2. User Registration</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>Give accurate information when registering.</li>
+  <li>Keep your account information secure.</li>
+  <li>You are responsible for activities on your account.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">3. Seller Verification</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>The administrator manually reviews seller requests and approves or rejects them.</li>
+  <li>Submitting a request does not guarantee approval.</li>
+  <li>Verification does not guarantee a seller is trustworthy or a product is genuine.</li>
+  <li>Confirm the seller's identity and product details yourself before buying.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">4. Listing Products</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>Sellers must give honest descriptions, accurate prices and genuine product information.</li>
+  <li>Do not list illegal, prohibited, counterfeit or misleading products.</li>
+  <li>TradeLift may remove listings that break these terms.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">5. Buyer Responsibilities</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>Check descriptions, prices, delivery arrangements and seller details before buying.</li>
+  <li>Be careful when talking to sellers or making payments.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">6. Payments and Transactions</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>TradeLift does not guarantee payment processing, orders, deliveries or refunds.</li>
+  <li>Unless stated otherwise, TradeLift does not process or hold payments.</li>
+  <li>TradeLift is not a party to deals made directly between buyers and sellers.</li>
+  <li>Each person is responsible for their own role in a transaction.</li>
+  <li>Keep records of payments in case of an emergency.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">7. Prohibited Activities</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>Giving false information or pretending to be someone else.</li>
+  <li>Fraud or trying to scam other users.</li>
+  <li>Uploading harmful software or trying to hack the website.</li>
+  <li>Misusing another user's personal information.</li>
+  <li>Using TradeLift for unlawful activities.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">8. Privacy and Personal Information</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>TradeLift aims to handle your information responsibly.</li>
+  <li>Do not share passwords, PINs or banking details in public listings or unsecured messages.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">9. Limitation of Liability</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>As far as the law allows, TradeLift is not responsible for losses from transactions between users, inaccurate listings, delivery disputes or other users' actions.</li>
+  <li>Nothing here excludes liability that cannot legally be excluded.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">10. Account Suspension</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>TradeLift may restrict or suspend access where there is reasonable evidence of fraud, abuse, security risks or breaking these terms, subject to the law.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">11. Changes to These Terms</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>TradeLift may update these terms as the website grows.</li>
+  <li>Updated terms will be published on the website with a new effective date.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">12. Applicable Law</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>These terms are meant to follow the laws of Kenya, including consumer protection and data protection requirements.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">13. Contact and Support</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>For questions, complaints or seller verification requests, contact the TradeLift administrator through the official WhatsApp contact on the website or the email provided.</li>
+</ul>
+
+<h4 style="margin:12px 0 4px;">14. Acceptance of Terms</h4>
+<ul style="margin:0; padding-left:20px;">
+  <li>By selecting "I Agree", creating an account or using TradeLift, you confirm that you have read and understood these terms.</li>
+  <li>Verification is not a guarantee that a seller is trustworthy or a product is genuine.</li>
+  <li>Administrators follow up on all activities.</li>
+</ul>
+
+<p style="margin:14px 0 0; text-align:center;"><b>Welcome to TRADELIFT LIMITED. Trading made easy.</b></p>
+
+</div>
+<a href="#" onclick="var b=document.getElementById('termsBox');var open=b.style.maxHeight==='none';b.style.maxHeight=open?'120px':'none';this.textContent=open?'Read more':'Read less';return false;" style="display:block; margin:0 0 10px; color:#0a7d3b; font-weight:bold; font-size:14px;">Read more</a>
+<label style="display:block; margin:8px 0 12px;">
+  <input type="checkbox" id="agree"> I agree to the Terms and Conditions
+</label>
+<button class="primary" style="width:100%" onclick="submitRegistration()">Continue</button></div></div>
+<div id="toast" class="notice hidden">
+</div>
+<script>
+const data=[
+{id:1,name:"Fresh tomatoes",cat:"Agriculture",price:800,unit:"per kg",seller:"Green Farms Ltd",location:"Nairobi",emoji:"🍅",verified:true},
+{id:2,name:"Dry beans",cat:"Agriculture",price:3000,unit:"per 100kg",seller:"Kikuyu Traders",location:"Kiambu",emoji:"🫘",verified:false},
+{id:3,name:"Solar panel 300W",cat:"Electronics",price:18000,unit:"each",seller:"Bright Energy Solutions",location:"Nakuru",emoji:"🔆",verified:true},
+{id:4,name:"Maize Grade 1",cat:"Agriculture",price:2500,unit:"per 90kg",seller:"Fresh Supplies",location:"Meru",emoji:"🌽",verified:true},
+{id:5,name:"Cooking oil",cat:"Food & household",price:4500,unit:"20 litres",seller:"Wholesale Hub",location:"Nairobi",emoji:"🛢️",verified:false},
+{id:6,name:"Urea fertilizer",cat:"Agriculture",price:3200,unit:"per 50kg",seller:"GreenAgri Ltd",location:"Eldoret",emoji:"🌱",verified:true}
+];
+let cats=["All","Agriculture","Electronics","Building","Food & household","Fashion","Other"];let activeCat="All";let selectedRole="Buyer";
+function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.classList.remove("hidden");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.add("hidden"),3500)}
+function renderProducts(){const q=document.getElementById("search").value.toLowerCase();const list=data.filter(p=>(activeCat==="All"||p.cat===activeCat)&&(`${p.name} ${p.seller} ${p.location}`).toLowerCase().includes(q));document.getElementById("products").innerHTML=list.map(p=>`<article class="card"><div class="photo">${p.emoji}</div><div class="productBody"><b>${p.name}</b><div class="price">KSh ${p.price.toLocaleString()} <span class="small muted">${p.unit}</span></div><div class="small muted">${p.seller} ${p.verified?"✓":""}</div><div class="small muted">${p.location} · ${p.cat}</div><button class="wide" onclick="toast('Sign in to contact this seller and place an order.')">View product & contact seller</button></div></article>`).join("")||'<p class="muted">No products match your search.</p>'}
+function renderChips(){document.getElementById("chips").innerHTML=cats.map(c=>`<button class="chip ${c===activeCat?"active":""}" onclick="activeCat='${c}';renderChips();renderProducts()">${c}</button>`).join("")}
+function showTab(tab){["market","sell","chat","admin"].forEach(id=>document.getElementById(id).classList.toggle("hidden",id!==tab));document.getElementById("heading").textContent=({market:"Explore marketplace",sell:"Sell on TradeLift",chat:"Messages",admin:"Administrator"})[tab];document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));window.scrollTo({top:document.querySelector("main").offsetTop-70,behavior:"smooth"})}
+document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>showTab(b.dataset.tab)));
+function openRegister(role){if(role){selectedRole=role;document.querySelectorAll(".role").forEach(b=>b.classList.toggle("selected",b.dataset.role===role))}document.getElementById("modal").classList.remove("hidden")}
+function closeRegister(){document.getElementById("modal").classList.add("hidden")}
+function chooseRole(btn){selectedRole=btn.dataset.role;document.querySelectorAll(".role").forEach(b=>b.classList.toggle("selected",b===btn))}
+function calcFee(){let n=Math.max(0,Number(document.getElementById("sale").value)||0);let f=Math.round(n*.05);document.getElementById("fee").value=f;document.getElementById("net").value=n-f}
+function saveProduct(){if(!document.getElementById("pname").value||!document.getElementById("pprice").value){toast("Enter a product name and price first.");return}toast("Product details captured in this session. Connect the listing database to publish and synchronise products.")}
+const ADMIN_WA=["254105339063","254754740313"];
+function whatsappAdmin(i,d){
+  d=d||{};
+  const msg="Hello TradeLift, I would like to become a seller."+
+    "\nName: "+(d.name||"")+
+    "\nBusiness: "+(d.business||"")+
+    "\nPhone: "+(d.phone||"")+
+    "\nEmail: "+(d.email||"");
+  window.open("https://wa.me/"+ADMIN_WA[i]+"?text="+encodeURIComponent(msg),"_blank");
+}
+function sendSellerWA(i){
+  const name=document.getElementById("regName").value.trim();
+  const phone=document.getElementById("regPhone").value.trim();
+  if(!name||!phone){toast("Enter your full name and phone number first.");return;}
+  whatsappAdmin(i,{name:name,phone:phone,email:document.getElementById("regEmail").value.trim(),business:document.getElementById("regBusiness").value.trim()});
+}
+document.body.appendChild(document.getElementById("modal"));
+document.body.appendChild(document.getElementById("toast"));
+function sendChat(){let input=document.getElementById("chatText");if(!input.value.trim())return;const b=document.createElement("div");b.className="bubble me";b.textContent=input.value.trim();document.querySelector(".chatmain").insertBefore(b,document.querySelector(".chatInput"));input.value=""}
+
+
+function submitRegistration(){
+  const name=document.getElementById("regName").value.trim();
+  const phone=document.getElementById("regPhone").value.trim();
+  const email=document.getElementById("regEmail").value.trim();
+  const password=document.getElementById("regPassword").value;
+  const confirm=document.getElementById("regConfirmPassword").value;
+  if(!name||!phone||!email||!password||!confirm){
+    toast("Full name, phone number, email and both password fields are required.");
+    return;
+  }
+  if(password!==confirm){
+    toast("The passwords do not match.");
+    return;
+  }
+  toast("Registration details received. Complete secure account-service integration to activate the account.");
+  closeRegister();
+}
+
+function signIn(){
+  const email=document.getElementById("loginEmail").value.trim();
+  const phone=document.getElementById("loginPhone").value.trim();
+  const password=document.getElementById("loginPassword").value;
+  const role=document.getElementById("loginRole").value;
+  const error=document.getElementById("loginError");
+  if(!email||!phone||!password){error.textContent="Email address, phone number and password are all required.";error.style.display="block";return;}
+  error.style.display="none";
+  // Account access must be verified by the connected authentication service before release.
+  document.getElementById("loginScreen").classList.add("hidden");
+  document.getElementById("appShell").classList.remove("hidden");
+  toast("Sign-in details accepted for this session as "+role+". Secure account verification must be enabled before public launch.");
+  if(role==="Administrator") showTab("admin");
+}
+document.getElementById("loginYear").textContent=new Date().getFullYear();
+document.getElementById("year").textContent=new Date().getFullYear();renderChips();renderProducts();calcFee();
+
+</script>
+
+<script type="module">updateDoc import { deleteDoc, doc, setDoc, getDoc, updateDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, addDoc, getDocs, query, orderBy, serverTimestamp }
+  from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+ import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, updateProfile, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { deleteDoc, doc, setDoc, getDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyC8yCvOZF_eIzNA1WoGrju9vUlFmax4WIY",
+  authDomain: "tradelift-425ce.firebaseapp.com",
+  projectId: "tradelift-425ce",
+  storageBucket: "tradelift-425ce.firebasestorage.app",
+  messagingSenderId: "896060730022",
+  appId: "1:896060730022:web:aeb26a7bd9bc1d87eaa267",
+  measurementId: "G-LVK8BW2XM0"
+};
+
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+let products = [];
+
+document.getElementById("products").innerHTML = '<p class="muted">Loading products...</p>';
+
+function esc(s){return String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+
+function resizeImage(file, maxW = 600) {
+  return new Promise(resolve => {
+    if (!file) return resolve("");
+    const reader = new FileReader();
+    reader.onload = e => {
+      const img = new Image();
+      img.onload = () => {
+        const s = Math.min(1, maxW / img.width);
+        const c = document.createElement("canvas");
+        c.width = img.width * s; c.height = img.height * s;
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        resolve(c.toDataURL("image/jpeg", 0.6));
+      };
+      img.src = e.target.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+window.renderProducts = function () {
+  const q = document.getElementById("search").value.toLowerCase();
+  const list = products.filter(p =>
+    (activeCat === "All" || p.cat === activeCat) &&
+    `${p.name} ${p.location} ${p.description}`.toLowerCase().includes(q));
+  document.getElementById("products").innerHTML = list.map(p => `
+    <article class="card">
+      <div class="photo">${p.photo ? `<img src="${p.photo}" style="width:100%;height:100%;object-fit:cover">` : "📦"}</div>
+      <div class="productBody">
+        <b>${esc(p.name)}</b>
+        <div class="price">KSh ${Number(p.price).toLocaleString()} <span class="small muted">${esc(p.unit)}</span></div>
+        <div class="small muted">${esc(p.location)} · ${esc(p.cat)}</div>
+        <div class="small muted">${esc(p.description)}</div>
+        <button class="wide" onclick="toast('Sign in to contact this seller and place an order.')">View product & contact seller</button>
+      </div>
+    </article>`).join("") || '<p class="muted">No products yet. Be the first to post one!</p>';
+};
+
+async function loadProducts() {
+  try {
+    const snap = await getDocs(query(collection(db, "products"), orderBy("createdAt", "desc")));
+    products = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+if(window.tlSyncSaved) window.tlSyncSaved(products);
+    renderProducts();
+  } catch (e) {
+    console.error(e);
+    toast("Could not load products. Press F12 and check the Console.");
+  }
+}
+
+window.saveProduct = async function () {
+  const name = document.getElementById("pname").value.trim();
+  const price = Number(document.getElementById("pprice").value);
+  if (!name || !price) { toast("Enter a product name and price first."); return; }
+  toast("Saving...");
+  try {
+    const photo = await resizeImage(document.getElementById("pimage").files[0]);
+    await addDoc(collection(db, "products"), {
+      name,
+      price,
+      cat: document.getElementById("pcat").value,
+      qty: Number(document.getElementById("pqty").value) || 0,
+      unit: document.getElementById("punit").value.trim(),
+      location: document.getElementById("plocation").value.trim(),
+      description: document.getElementById("pdesc").value.trim(),
+      photo,
+      createdAt: serverTimestamp()
+    });
+    ["pname","pprice","pqty","punit","plocation","pdesc","pimage"].forEach(id => document.getElementById(id).value = "");
+    toast("Product saved!");
+    await loadProducts();
+    showTab("market");
+  } catch (e) {
+    console.error(e);
+    toast("Could not save. Press F12 and check the Console.");
+  }
+};
+
+loadProducts();
+const auth = getAuth(app);
+window. = function () {
+  document.getElementById("adminPanel").classList.remove("hidden");
+  renderAdminProducts();
+  loadUsers();
+}; = function () {
+  document.getElementById("adminPanel").classList.remove("hidden");
+  renderAdminProducts();
+};
+
+window.renderAdminProducts = function () {
+  document.getElementById("adminProducts").innerHTML = products.map(p => `
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)">
+      <span>${esc(p.name)} · KSh ${Number(p.price).toLocaleString()} · ${esc(p.location)}</span>
+      <button class="wide" style="width:auto;margin:0;padding:6px 12px" onclick="deleteProduct('${p.id}')">Delete</button>
+    </div>`).join("") || '<p class="muted">No products yet.</p>';
+};
+
+let allUsers = [];
+
+window.loadUsers = async function () {
+  const snap = await getDocs(collection(db, "users"));
+  allUsers = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+  renderAdminUsers();
+};
+
+window.renderAdminUsers = function () {
+  const q = document.getElementById("userSearch").value.toLowerCase();
+  const role = document.getElementById("userRoleFilter").value;
+  const list = allUsers.filter(u =>
+    (!role || u.role === role) &&
+    `${u.name} ${u.email} ${u.phone}`.toLowerCase().includes(q));
+  document.getElementById("adminUsers").innerHTML = list.map(u => `
+    <div style="padding:8px 0;border-bottom:1px solid var(--line)">
+      <b>${esc(u.name)}</b> · ${esc(u.role)} · ${esc(u.status)}
+      <input class="field" id="em_${u.id}" value="${esc(u.email)}" placeholder="Email">
+      <input class="field" id="ph_${u.id}" value="${esc(u.phone)}" placeholder="Phone">
+      <button class="wide" style="width:auto;padding:6px 12px" onclick="saveUser('${u.id}')">Save</button>
+    </div>`).join("") || '<p class="muted">No users found.</p>';
+};
+
+let allUsers = [];
+
+window.loadUsers = async function () {
+  const snap = await getDocs(collection(db, "users"));
+  allUsers = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+  renderAdminUsers();
+};
+
+window.renderAdminUsers = function () {
+  const q = document.getElementById("userSearch").value.toLowerCase();
+  const role = document.getElementById("userRoleFilter").value;
+  const list = allUsers.filter(u =>
+    (!role || u.role === role) &&
+    `${u.name} ${u.email} ${u.phone} ${u.business}`.toLowerCase().includes(q));
+
+  document.getElementById("adminUsers").innerHTML = list.length ? `
+    <table style="width:100%;border-collapse:collapse;font-size:13px;min-width:680px">
+      <tr style="text-align:left">
+        <th>Name</th><th>Email</th><th>Phone</th><th>Business</th>
+        <th>Role</th><th>Status</th><th>Joined</th><th></th>
+      </tr>
+      ${list.map(u => `
+        <tr style="border-top:1px solid var(--line)">
+          <td>${esc(u.name)}</td>
+          <td><a href="mailto:${esc(u.email)}">${esc(u.email)}</a></td>
+          <td><a href="tel:${esc(u.phone)}">${esc(u.phone)}</a></td>
+          <td>${esc(u.business)}</td>
+          <td>${esc(u.role)}</td>
+          <td>${esc(u.status)}</td>
+          <td>${u.createdAt?.toDate ? u.createdAt.toDate().toLocaleDateString() : ""}</td>
+          <td><button onclick="editUser('${u.id}')">Edit</button></td>
+        </tr>`).join("")}
+    </table>` : '<p class="muted">No users found.</p>';
+};
+
+window.editUser = async function (id) {
+  const u = allUsers.find(x => x.id === id);
+  const name  = prompt("Name:", u.name || "");   if (name === null) return;
+  const email = prompt("Email:", u.email || ""); if (email === null) return;
+  const phone = prompt("Phone:", u.phone || ""); if (phone === null) return;
+  try {
+    await updateDoc(doc(db, "users", id), {
+      name: name.trim(), email: email.trim(), phone: phone.trim()
+    });
+    toast("User updated.");
+    await loadUsers();
+  } catch (e) { console.error(e); toast("Could not save. Are you signed in as admin?"); }
+};
+window.deleteProduct = async function (id) {
+  if (!confirm("Delete this product?")) return;
+  try {
+    await deleteDoc(doc(db, "products", id));
+    toast("Product deleted.");
+    await loadProducts();
+    renderAdminProducts();
+  } catch (e) {
+    console.error(e);
+    toast("Could not delete. Are you signed in as admin?");
+  }
+};
+const ADMIN_EMAILS = ["shiruwanjiru821@gmail.com", "shemkinoti81@gmail.com"];
+
+let currentProfile = null;
+let registering = false;
+
+async function enterApp(user) {
+  const snap = await getDoc(doc(db, "users", user.uid));
+  currentProfile = snap.exists() ? snap.data() : { role: "Buyer", status: "active" };
+  if (ADMIN_EMAILS.includes(user.email)) currentProfile.role = "Administrator";
+  document.getElementById("loginScreen").classList.add("hidden");
+  document.getElementById("appShell").classList.remove("hidden");
+  toast("Welcome, " + (user.displayName || user.email));
+}
+
+onAuthStateChanged(auth, user => {
+  if (registering) return;
+  if (user) {
+    enterApp(user);
+  } else {
+    currentProfile = null;
+    document.getElementById("appShell").classList.add("hidden");
+    document.getElementById("loginScreen").classList.remove("hidden");
+  }
+});
+
+window.signIn = async function () {
+  const email = document.getElementById("loginEmail").value.trim();
+  const password = document.getElementById("loginPassword").value;
+  const error = document.getElementById("loginError");
+  if (!email || !password) {
+    error.textContent = "Enter your email and password.";
+    error.style.display = "block";
+    return;
+  }
+  try {
+    await signInWithEmailAndPassword(auth, email, password);
+    error.style.display = "none";
+  } catch (e) {
+    error.textContent = "Wrong email or password.";
+    error.style.display = "block";
+  }
+};
+
+window.submitRegistration = async function () {
+  const name = document.getElementById("regName").value.trim();
+  const phone = document.getElementById("regPhone").value.trim();
+  const email = document.getElementById("regEmail").value.trim();
+  const password = document.getElementById("regPassword").value;
+  const confirm = document.getElementById("regConfirmPassword").value;
+  const business = document.getElementById("regBusiness").value.trim();
+  if (!name || !phone || !email || !password || !confirm) { toast("Fill in all fields marked *."); return; }
+  if (password.length < 8) { toast("Password must be at least 8 characters."); return; }
+  if (password !== confirm) { toast("The passwords do not match."); return; }
+  registering = true;
+  try {
+    const cred = await createUserWithEmailAndPassword(auth, email, password);
+    await updateProfile(cred.user, { displayName: name });
+    await setDoc(doc(db, "users", cred.user.uid), {
+      name, phone, email, business,
+      role: selectedRole,
+      status: selectedRole === "Seller" ? "pending" : "active",
+      createdAt: serverTimestamp()
+    });
+    registering = false;
+    closeRegister();
+    await enterApp(cred.user);
+    if (selectedRole === "Seller") toast("Account created. Your seller application is waiting for approval.");
+  } catch (e) {
+    registering = false;
+    console.error(e);
+    if (e.code === "auth/email-already-in-use") toast("This email is already registered. Please sign in.");
+    else toast("Could not create the account. Check your details and try again.");
+  }
+};
+
+const _saveProduct = window.saveProduct;
+window.saveProduct = async function () {
+  const p = currentProfile;
+  const ok = auth.currentUser && p && (p.role === "Administrator" || (p.role === "Seller" && p.status === "approved"));
+  if (!ok) { toast("Only approved sellers can post products."); return; }
+  return _saveProduct();
+};
+
+window.logoutUser = function () { signOut(auth); };
+window.adminSignIn = async function () {
+  const status = document.getElementById("adminStatus");
+  try {
+    const cred = await signInWithEmailAndPassword(
+      auth,
+      document.getElementById("adminEmail").value.trim(),
+      document.getElementById("adminPassword").value
+    );
+    if (!ADMIN_EMAILS.includes(cred.user.email)) {
+      await signOut(auth);
+      status.textContent = "This account is not an administrator.";
+      return;
+    }
+    status.textContent = "Signed in as admin: " + cred.user.email;
+  showAdminPanel();
+  } catch (e) {
+    status.textContent = "Wrong email or password.";
+  }
+};
+</script>
+
+<script>
+(function () {
+  var ADMIN_WA = ["254105339063", "254754740313"];
+
+  document.body.appendChild(document.getElementById("modal"));
+  document.body.appendChild(document.getElementById("toast"));
+
+  var box = document.createElement("div");
+  box.id = "sellerWA";
+  box.className = "hidden";
+  box.innerHTML =
+    '<p class="small muted">Sellers: send your approval request on WhatsApp.</p>' +
+    '<button class="primary" style="width:100%;margin-top:8px" onclick="sendSellerWA(0)">Send approval request to Admin 1 on WhatsApp</button>' +
+    '<button class="primary" style="width:100%;margin-top:8px" onclick="sendSellerWA(1)">Send approval request to Admin 2 on WhatsApp</button>';
+  document.querySelector("#modal .modal").appendChild(box);
+
+  function sync() { box.classList.toggle("hidden", selectedRole !== "Seller"); }
+
+  var _choose = window.chooseRole;
+  window.chooseRole = function (btn) { _choose(btn); sync(); };
+  var _open = window.openRegister;
+  window.openRegister = function (role) { _open(role); sync(); };
+
+  window.sendSellerWA = function (i) {
+    var name = document.getElementById("regName").value.trim();
+    var phone = document.getElementById("regPhone").value.trim();
+    if (!name || !phone) { toast("Enter your full name and phone number first."); return; }
+    var msg = "Hello TradeLift, I would like to become a seller." +
+      "\nName: " + name +
+      "\nBusiness: " + document.getElementById("regBusiness").value.trim() +
+      "\nPhone: " + phone +
+      "\nEmail: " + document.getElementById("regEmail").value.trim();
+    window.open("https://wa.me/" + ADMIN_WA[i] + "?text=" + encodeURIComponent(msg), "_blank");
+  };
+})();
+</script>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, addDoc, getDocs, getDoc, setDoc, updateDoc, deleteDoc, doc, query, orderBy, where, serverTimestamp, onSnapshot } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, updateProfile, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+/* ---- fix the page layout so Create account works on the first screen ---- */
+document.body.appendChild($("modal"));
+document.body.appendChild($("toast"));
+["loginRole", "loginPhone"].forEach(id => {
+  $(id).style.display = "none";
+  const l = document.querySelector('label[for="' + id + '"]');
+  if (l) l.style.display = "none";
+});
+const joinBtn = document.querySelector(".join");
+joinBtn.textContent = "Sign out";
+joinBtn.setAttribute("onclick", "logoutUser()");
+
+const sellPanel = document.querySelector("#sell .panel");
+const hr = sellPanel.querySelector("hr");
+const sellForm = document.createElement("div");
+sellForm.id = "sellForm";
+while (hr.nextSibling) sellForm.appendChild(hr.nextSibling);
+sellPanel.appendChild(sellForm);
+sellPanel.querySelector("p.muted").style.display = "none";
+sellPanel.querySelector("button.primary").style.display = "none";
+const sellTitle = sellPanel.querySelector("h3");
+sellTitle.textContent = "Sell on TradeLift";
+sellTitle.insertAdjacentHTML("afterend",
+  '<p class="muted" id="sellStatus"></p>' +
+  '<div id="waBtn" class="hidden"><button class="primary" onclick="whatsappAdmin(0)">Message Admin 1 on WhatsApp</button> <button class="primary" onclick="whatsappAdmin(1)">Message Admin 2 on WhatsApp</button></div>');
+
+document.querySelector("#admin .panel").innerHTML =
+'<h3>Administrator</h3><p class="muted" id="adminNote"></p>' +
+'<h4>User Statistics</h4>' +
+'<div id="userStats" class="panel">Loading user statistics...</div>' +
+'<h4 style="display:flex;align-items:center;justify-content:space-between;">Manage Product Categories <button type="button" id="categoryArrow" onclick="toggleCategoryList()">▼</button></h4>' +
+'<input class="field" id="newCategory" placeholder="Enter new category name">' +
+'<button class="primary" onclick="addNewCategory()">Add Category</button>' +
+'<div id="categoryList"></div>' +
+    '<h4>Seller applications</h4><div id="pendingSellers"></div>' +
+  '<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">' +
+  '<h4>All products</h4><div id="adminProducts"></div>' +
+'<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">' +
+'<h4>Users (buyers & sellers)</h4>' +
+ '<button class="primary" onclick="loadUsers()">Show all users</button>' +
+'<input class="field" id="userSearch" placeholder="Search name, email or phone" oninput="renderAdminUsers()">' +
+'<select class="field" id="userRoleFilter" onchange="renderAdminUsers()"><option value="">All</option><option>Buyer</option><option>Seller</option></select>' +
+'<div id="adminUsers" style="overflow-x:auto"></div>';
+document.querySelectorAll('[data-tab="admin"]').forEach(b => b.classList.add("hidden"));
+
+/* ---- STEP 1: select the next line and paste your own "const firebaseConfig = {
+  apiKey: "...",
+  authDomain: "...",
+  projectId: "...",
+  ...
+};;" over it ---- */
+const firebaseConfig = {
+  apiKey: "AIzaSyC8yCvOZF_eIzNA1WoGrju9vUlFmax4WIY",
+  authDomain: "tradelift-425ce.firebaseapp.com",
+  projectId: "tradelift-425ce",
+  storageBucket: "tradelift-425ce.firebasestorage.app",
+  messagingSenderId: "896060730022",
+  appId: "1:896060730022:web:aeb26a7bd9bc1d87eaa267",
+  measurementId: "G-LVK8BW2XM0"
+};
+/* ---- STEP 2: the two administrator emails (as added in Firebase Authentication) ---- */
+const ADMIN_EMAILS = ["shiruwanjiru821@gmail.com", "shemkinoti81@gmail.com"];
+/* ---- STEP 3: the two administrator WhatsApp numbers (254 format, no + or spaces) ---- */
+const ADMIN_WA = ["254105339063", "254754740313"];
+
+if (!firebaseConfig.apiKey) {
+  alert("Firebase config is missing. Paste it at STEP 1 in index.html, save, then reload.");
+  throw new Error("Firebase config missing");
+}
+
+const app = initializeApp(firebaseConfig, "tradeliftAdmin");
+const db = getFirestore(app);
+const auth = getAuth(app);
+
+let products = [];
+let pendingList = [];
+let currentProfile = null;
+let registering = false;
+
+const isAdminUser = u => !!u && ADMIN_EMAILS.map(e => e.toLowerCase()).includes((u.email || "").toLowerCase());
+const canPost = () => !!(auth.currentUser && currentProfile && (currentProfile.role === "Administrator" || (currentProfile.role === "Seller" && currentProfile.status === "approved")));
+const waNumber = p => { p = String(p || "").replace(/\D/g, ""); if (p.startsWith("0")) p = "254" + p.slice(1); return p; };
+
+function resizeImage(file, maxW = 600) {
+  return new Promise(resolve => {
+    if (!file) return resolve("");
+    const reader = new FileReader();
+    reader.onload = e => {
+      const img = new Image();
+      img.onload = () => {
+        const s = Math.min(1, maxW / img.width);
+        const c = document.createElement("canvas");
+        c.width = img.width * s; c.height = img.height * s;
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        resolve(c.toDataURL("image/jpeg", 0.6));
+      };
+      img.src = e.target.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+window.contactSeller = function (btn) {
+  const num = waNumber(btn.dataset.phone);
+  if (!num) { toast("This seller has not added a phone number."); return; }
+  const msg = "Hello, I am interested in your " + btn.dataset.name + " on TradeLift.";
+  window.open("https://wa.me/" + num + "?text=" + encodeURIComponent(msg), "_blank");
+};
+
+/* ---- products ---- */
+window.renderProducts = function () {
+  const q = $("search").value.toLowerCase();
+  const list = products.filter(p => (activeCat === "All" || p.cat === activeCat) &&
+    `${p.name} ${p.sellerName} ${p.location} ${p.description}`.toLowerCase().includes(q));
+  $("products").innerHTML = list.map(p => `
+    <article class="card">
+      <div class="photo">${p.photo ? `<img src="${p.photo}" alt="" style="width:100%;height:100%;object-fit:cover">` : "📦"}</div>
+      <div class="productBody">
+        <b>${esc(p.name)}</b>
+        <div class="price">KSh ${Number(p.price).toLocaleString()} <span class="small muted">${esc(p.unit)}</span></div>
+        <div class="small muted">${esc(p.sellerName)}</div>
+        <div class="small muted">${esc(p.location)} · ${esc(p.cat)}</div>
+        <div class="small muted">${esc(p.description)}</div>
+  <button class="wide" data-phone="${esc(p.sellerPhone)}" data-name="${esc(p.name)}" onclick="contactSeller(this)">View product & contact seller</button>
+      <button class="wide" data-seller="${esc(p.sellerId)}" data-sname="${esc(p.sellerName)}" onclick="startChat(this.dataset.seller,this.dataset.sname)">💬 Chat in app</button>
+              </div>
+    </article>`).join("") || '<p class="muted">No products yet. Be the first to post one!</p>';
+};
+
+async function loadProducts() {
+  try {
+    const snap = await getDocs(query(collection(db, "products"), orderBy("createdAt", "desc")));
+    products = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+if(window.tlSyncSaved) window.tlSyncSaved(products);
+    renderProducts();
+    if (currentProfile && currentProfile.role === "Administrator") renderAdminProducts();
+  } catch (e) {
+    console.error(e);
+    toast("Could not load products. Press F12 and check the Console.");
+  }
+}
+
+window.saveProduct = async function () {
+  if (!canPost()) { toast("Only approved sellers can post products."); return; }
+  const name = $("pname").value.trim();
+  const price = Number($("pprice").value);
+  if (!name || !price) { toast("Enter a product name and price first."); return; }
+  toast("Saving...");
+  try {
+    const photo = await resizeImage($("pimage").files[0]);
+    await addDoc(collection(db, "products"), {
+      name, price,
+      cat: $("pcat").value,
+      qty: Number($("pqty").value) || 0,
+      unit: $("punit").value.trim(),
+      location: $("plocation").value.trim(),
+      description: $("pdesc").value.trim(),
+      photo,
+      sellerId: auth.currentUser.uid,
+      sellerName: currentProfile.business || currentProfile.name || auth.currentUser.email,
+      sellerPhone: currentProfile.phone || "",
+      createdAt: serverTimestamp()
+    });
+    ["pname", "pprice", "pqty", "punit", "plocation", "pdesc", "pimage"].forEach(id => $(id).value = "");
+    toast("Product saved!");
+    await loadProducts();
+    showTab("market");
+  } catch (e) {
+    console.error(e);
+    toast("Could not save. Press F12 and check the Console.");
+  }
+};
+
+/* ---- sell tab ---- */
+function updateSellArea() {
+  const p = currentProfile || {};
+  $("sellForm").classList.toggle("hidden", !canPost());
+  $("waBtn").classList.toggle("hidden", !(p.role === "Seller" && p.status !== "approved"));
+  const s = $("sellStatus");
+  if (p.role === "Administrator") s.textContent = "You can post products as an administrator.";
+  else if (p.role === "Seller" && p.status === "approved") s.textContent = "Your seller account is approved. You can post products.";
+  else if (p.role === "Seller" && p.status === "pending") s.textContent = "Your seller application is waiting for approval. Tap a button to message the administrators on WhatsApp.";
+  else if (p.role === "Seller" && p.status === "rejected") s.textContent = "Your seller application was not approved. Please contact TradeLift.";
+  else s.textContent = "You have a Buyer account. To sell, sign out and create a Seller account.";
+}
+
+async function refreshProfile() {
+  const u = auth.currentUser;
+  if (u && currentProfile && currentProfile.role !== "Administrator") {
+    try {
+      const snap = await getDoc(doc(db, "users", u.uid));
+      if (snap.exists()) currentProfile = { ...currentProfile, ...snap.data() };
+    } catch (e) { console.error(e); }
+  }
+  updateSellArea();
+}
+
+window.whatsappAdmin = function (i) {
+  const p = currentProfile || {};
+  const msg = "Hello TradeLift, I applied to become a seller.\nName: " + (p.name || "") + "\nBusiness: " + (p.business || "") + "\nPhone: " + (p.phone || "") + "\nEmail: " + (p.email || "");
+  window.open("https://wa.me/" + ADMIN_WA[i] + "?text=" + encodeURIComponent(msg), "_blank");
+};
+
+let allUsers = [];
+
+window.loadUsers = async function () {
+  const snap = await getDocs(collection(db, "users"));
+  allUsers = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+  renderAdminUsers();
+};
+
+window.renderAdminUsers = function () {
+  const q = document.getElementById("userSearch").value.toLowerCase();
+  const role = document.getElementById("userRoleFilter").value;
+  const list = allUsers.filter(u =>
+    (!role || u.role === role) &&
+    `${u.name} ${u.email} ${u.phone} ${u.business}`.toLowerCase().includes(q));
+
+  document.getElementById("adminUsers").innerHTML = list.length ? `
+    <table style="width:100%;border-collapse:collapse;font-size:13px;min-width:680px">
+      <tr style="text-align:left">
+        <th>Name</th><th>Email</th><th>Phone</th><th>Business</th>
+        <th>Role</th><th>Status</th><th>Joined</th><th></th>
+      </tr>
+      ${list.map(u => `
+        <tr style="border-top:1px solid var(--line)">
+          <td>${esc(u.name)}</td>
+          <td><a href="mailto:${esc(u.email)}">${esc(u.email)}</a></td>
+          <td><a href="tel:${esc(u.phone)}">${esc(u.phone)}</a></td>
+          <td>${esc(u.business)}</td>
+          <td>${esc(u.role)}</td>
+          <td>${esc(u.status)}</td>
+          <td>${u.createdAt?.toDate ? u.createdAt.toDate().toLocaleDateString() : ""}</td>
+          <td><button onclick="editUser('${u.id}')">Edit</button> <button onclick="deleteUser('${u.id}')" style="color:#b42318">Delete</b
+        </tr>`).join("")}
+    </table>` : '<p class="muted">No users found.</p>';
+};
+
+window.editUser = async function (id) {
+  const u = allUsers.find(x => x.id === id);
+  const name  = prompt("Name:", u.name || "");   if (name === null) return;
+  const email = prompt("Email:", u.email || ""); if (email === null) return;
+  const phone = prompt("Phone:", u.phone || ""); if (phone === null) return;
+  try {
+    await updateDoc(doc(db, "users", id), {
+      name: name.trim(), email: email.trim(), phone: phone.trim()
+    });
+    toast("User updated.");
+    await loadUsers();
+  } catch (e) { console.error(e); toast("Could not save. Are you signed in as admin?"); }
+};
+
+window.deleteUser = async function (id) {
+  const u = allUsers.find(x => x.id === id);
+  if (!u) return;
+  if (!currentProfile || currentProfile.role !== "Administrator") {
+    toast("Only administrators can delete users."); return;
+  }
+  if (ADMIN_EMAILS.includes(u.email)) {
+    toast("Administrator accounts cannot be deleted."); return;
+  }
+  if (!confirm("Delete " + (u.name || u.email) + " (" + u.role + ")? This cannot be undone.")) return;
+  try {
+    await deleteDoc(doc(db, "users", id));
+    toast("User deleted.");
+    await loadUsers();
+    loadUserStats();
+    loadPendingSellers();
+  } catch (e) { console.error(e); toast("Could not delete. Are you signed in as admin?"); }
+};
+/* ---- admin ---- */
+async function loadPendingSellers() {
+  const box = $("pendingSellers");
+  try {
+    const snap = await getDocs(query(collection(db, "users"), where("status", "==", "pending")));
+    pendingList = snap.docs.map(d => ({ uid: d.id, ...d.data() }));
+    box.innerHTML = pendingList.map((u, i) => `
+      <div style="padding:8px 0;border-bottom:1px solid var(--line)">
+        <b>${esc(u.name)}</b> · ${esc(u.business || "no business name")}<br>
+        <span class="small muted">${esc(u.phone)} · ${esc(u.email)}</span><br>
+        <button class="wide" style="width:auto;padding:6px 12px" onclick="decideSeller(${i},'approved')">Approve</button>
+        <button class="wide" style="width:auto;padding:6px 12px;background:#fde8e8;color:#b42318" onclick="decideSeller(${i},'rejected')">Reject</button>
+      </div>`).join("") || '<p class="muted">No applications waiting.</p>';
+  } catch (e) {
+    console.error(e);
+    box.innerHTML = '<p class="muted">Could not load applications. Check the Firestore rules.</p>';
+  }
+}
+
+window.myListCat = "All";
+window.myListItems = [];
+window.renderMyListings = function () {
+  const body = document.getElementById("pageBody");
+  const names = Array.from(document.getElementById("pcat").options).map(o => o.value);
+  const tabs = ["All", ...names];
+  const match = p => {
+    const c = String(p.cat || "");
+    if (window.myListCat === "All") return true;
+    if (window.myListCat === "Other") return c === "Other" || !names.includes(c);
+    return c === window.myListCat;
+  };
+  const chips = tabs.map(c =>
+    `<button type="button" data-cat="${esc(c)}" onclick="window.myListCat=this.dataset.cat;window.renderMyListings()"
+      style="margin:3px 4px 3px 0;padding:6px 12px;border:0;border-radius:18px;cursor:pointer;font-size:13px;
+      background:${c === window.myListCat ? '#14532d' : '#e5e7eb'};color:${c === window.myListCat ? '#fff' : '#222'}">${esc(c)}</button>`
+  ).join("");
+  const rows = window.myListItems.filter(match).map(p =>
+    `<div style="padding:8px 0;border-bottom:1px solid #ddd">
+      <b>${esc(p.name || "")}</b><br>
+      KSh ${esc(String(p.price || ""))} ${esc(p.unit || "")}
+    </div>`).join("") || `<p class="muted">No listings here yet.</p>`;
+  body.innerHTML = `<div style="margin-bottom:8px">${chips}</div>${rows}`;
+};window.loadMyListings = async function () {
+  const body = document.getElementById("pageBody");
+  try {
+    const user = auth.currentUser;
+    if (!user) { body.innerHTML = "Please sign in to see your listings."; return; }
+    const admins = ["shiruwanjiru821@gmail.com", "shemkinoti81@gmail.com"];
+    const isAdm = admins.includes(user.email);
+    const snap = await getDocs(collection(db, "products"));
+    window.myListItems = snap.docs
+      .map(d => ({ id: d.id, ...d.data() }))
+      ;
+    window.myListCat = "All";
+    window.renderMyListings();
+  } catch (e) {
+    console.error(e);
+    body.innerHTML = "Could not load listings.";
+  }
+};
+async function loadUserStats() {
+  const box = $("userStats");
+
+  try {
+    const snap = await getDocs(collection(db, "users"));
+    const users = snap.docs.map(d => d.data());
+
+    const buyers = users.filter(u => u.role === "Buyer").length;
+    const sellers = users.filter(u => u.role === "Seller");
+    const pending = sellers.filter(u => u.status === "pending").length;
+    const approved = sellers.filter(u => u.status === "approved").length;
+    const rejected = sellers.filter(u => u.status === "rejected").length;
+
+    box.innerHTML = `
+      <p>Total users: <b>${users.length}</b></p>
+      <p>Buyers: <b>${buyers}</b></p>
+      <p>Total sellers: <b>${sellers.length}</b></p>
+      <p>Approved sellers: <b>${approved}</b></p>
+      <p>Pending sellers: <b>${pending}</b></p>
+      <p>Rejected sellers: <b>${rejected}</b></p>
+    `;
+  } catch (error) {
+    console.error(error);
+    box.textContent = "Could not load user statistics.";
+  }
+}
+window.decideSeller = async function (i, decision) {
+  const u = pendingList[i];
+  if (!u) return;
+  try {
+    await updateDoc(doc(db, "users", u.uid), { status: decision });
+    toast("Seller " + decision + ".");
+    loadPendingSellers();
+    const msg = decision === "approved"
+      ? "Hello " + u.name + ", your TradeLift seller account is approved. Open the Sell tab to post your products."
+      : "Hello " + u.name + ", your TradeLift seller application was not approved. Please contact us for details.";
+    window.open("https://wa.me/" + waNumber(u.phone) + "?text=" + encodeURIComponent(msg), "_blank");
+  } catch (e) {
+    console.error(e);
+    toast("Could not update. Are you signed in as admin?");
+  }
+};
+
+function renderAdminProducts() {
+  $("adminProducts").innerHTML = products.map(p => `
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)">
+      <span>${esc(p.name)} · KSh ${Number(p.price).toLocaleString()} · ${esc(p.location)} · ${esc(p.sellerName)}</span>
+      <button class="wide" style="width:auto;margin:0;padding:6px 12px" onclick="deleteProduct('${p.id}')">Delete</button>
+    </div>`).join("") || '<p class="muted">No products yet.</p>';
+}
+window.deleteProduct = async function (id) {
+  if (!confirm("Delete this product AND all its orders?")) return;
+  const item = products.find(p => p.id === id);
+  try {
+    await deleteDoc(doc(db, "products", id));
+  } catch (e) {
+    console.error(e);
+    toast("Could not delete. Are you signed in as admin?");
+    return;
+  }
+  try {
+    if (item) await deleteOrdersFor(item);
+    toast("Product and its orders deleted.");
+  } catch (e) {
+    console.error(e);
+    alert("Product deleted, but its orders could not be deleted: " + e.message);
+  }
+  await loadProducts();
+};
+
+async function deleteOrdersFor(item) {
+  const same = v => String(v || "").trim().toLowerCase() === String(item.name || "").trim().toLowerCase();
+  const nameShared = products.some(p => p.id !== item.id && same(p.name));
+  const orders = (await getDocs(collection(db, "orders"))).docs.filter(d => {
+    const o = d.data();
+    return same(o.productName) && (item.sellerId ? o.sellerId === item.sellerId : !nameShared);
+  });
+  const feedIds = new Set(orders.map(d => d.data().publicId).filter(Boolean));
+  const feed = (await getDocs(collection(db, "publicOrders"))).docs
+    .filter(d => feedIds.has(d.id) || (!nameShared && same(d.data().product)));
+  for (const d of [...feed, ...orders]) await deleteDoc(d.ref);
+}
+/* ---- tabs ---- */
+const _showTab = window.showTab;
+window.showTab = function (tab) {
+  if (tab === "admin" && !(currentProfile && currentProfile.role === "Administrator")) { toast("Administrators only."); return; }
+  _showTab(tab);
+  if (tab === "sell") refreshProfile();
+};
+
+/* ---- accounts ---- */
+async function enterApp(user) {
+  let profile = { role: "Buyer", status: "active", name: user.displayName || "", email: user.email };
+  try {
+    const snap = await getDoc(doc(db, "users", user.uid));
+    if (snap.exists()) profile = { ...profile, ...snap.data() };
+  } catch (e) { console.error(e); }
+  if (isAdminUser(user)) { profile.role = "Administrator"; profile.status = "active"; }
+  currentProfile = profile;
+  currentProfile = profile;
+      window.currentUser = profile;
+  $("loginScreen").classList.add("hidden");
+  $("appShell").classList.remove("hidden");
+  const admin = profile.role === "Administrator";
+  document.querySelectorAll('[data-tab="admin"]').forEach(b => b.classList.toggle("hidden", !admin));
+  if (admin) {
+    $("adminNote").textContent = "Signed in as " + user.email;
+    loadPendingSellers();
+    loadUserStats();
+    renderAdminProducts();
+  }
+  updateSellArea();
+  _showTab("market");
+  setTimeout(() => window.scrollTo(0, 0), 100);
+  toast("Welcome, " + (profile.name || user.email));
+  window.showHowToBuy && window.showHowToBuy(profile);
+}
+
+onAuthStateChanged(auth, user => {
+  if (registering) return;
+  if (user) enterApp(user);
+  else {
+    currentProfile = null;
+    $("appShell").classList.add("hidden");
+    $("loginScreen").classList.remove("hidden");
+  }
+});
+
+window.signIn = async function () {
+  const email = $("loginEmail").value.trim();
+  const password = $("loginPassword").value;
+  const error = $("loginError");
+  if (!email || !password) { error.textContent = "Enter your email and password."; error.style.display = "block"; return; }
+  try {
+    await signInWithEmailAndPassword(auth, email, password);
+    error.style.display = "none";
+    $("loginPassword").value = "";
+  } catch (e) {
+    console.error(e);
+    error.textContent = e.code === "auth/too-many-requests" ? "Too many attempts. Please wait a few minutes." : "Wrong email or password.";
+    error.style.display = "block";
+  }
+};
+
+window.submitRegistration = async function () {
+  const name = $("regName").value.trim();
+  const phone = $("regPhone").value.trim();
+  const email = $("regEmail").value.trim();
+  const password = $("regPassword").value;
+  const confirmPw = $("regConfirmPassword").value;
+  const business = $("regBusiness").value.trim();
+  if (!name || !phone || !email || !password || !confirmPw) { toast("Fill in all fields marked *."); return; }
+  if (password.length < 8) { toast("Password must be at least 8 characters."); return; }
+  if (password !== confirmPw) { toast("The passwords do not match."); return; }
+  registering = true;
+  try {
+    const cred = await createUserWithEmailAndPassword(auth, email, password);
+    await updateProfile(cred.user, { displayName: name });
+    await setDoc(doc(db, "users", cred.user.uid), {
+      name, phone, email, business,
+      role: selectedRole,
+      status: selectedRole === "Seller" ? "pending" : "active",
+      createdAt: serverTimestamp()
+    });
+    registering = false;
+    closeRegister();
+    await enterApp(cred.user);
+    if (selectedRole === "Seller") toast("Account created. Open the Sell tab to message the administrators on WhatsApp.");
+  } catch (e) {
+    registering = false;
+    console.error(e);
+    if (e.code === "auth/email-already-in-use") toast("This email is already registered. Please sign in.");
+    else if (e.code === "auth/operation-not-allowed") toast("Email sign-up is not switched on in Firebase yet.");
+    else toast("Could not create the account. Press F12 and check the Console.");
+  }
+};
+
+window.logoutUser = function () { signOut(auth); };
+
+loadProducts();
+</script>
+<script type="module">
+import { getApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, addDoc, doc, setDoc, query, where, orderBy, onSnapshot, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+const app = getApp("tradeliftAdmin");
+const db = getFirestore(app);
+const auth = getAuth(app);
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+let currentChat = null, stopMsgs = null, stopList = null;
+let lastById = {};
+let m = {};
+function showBadge(n) {
+  document.querySelectorAll('[data-tab="chat"]').forEach(b => {
+    let s = b.querySelector(".tlBadge");
+    if (!n) { if (s) s.remove(); return; }
+    if (!s) { s = document.createElement("span"); s.className = "tlBadge"; b.appendChild(s); }
+    s.textContent = n;
+  });
+}
+
+window.startChat = async function (sellerId, sellerName) {
+  toast("Chat clicked");
+  const me = auth.currentUser;
+  if (!me) { toast("Sign in first."); return; }
+  if (!sellerId) { toast("This seller cannot be messaged in the app."); return; }
+  if (sellerId === me.uid) { toast("This is your own product."); return; }
+  const id = [me.uid, sellerId].sort().join("_");
+  try {
+    await setDoc(doc(db, "chats", id), {
+      participants: [me.uid, sellerId],
+      names: { [me.uid]: me.displayName || me.email, [sellerId]: sellerName || "Seller" },
+      updatedAt: serverTimestamp()
+    }, { merge: true });
+    showTab("chat");
+    openChat(id);
+    } catch (e) { alert("Chat error: " + e.message); }
+};
+
+window.openChat = function (id) {
+  currentChat = id;
+   localStorage.setItem("tl_seen_" + id, lastById[id] || 0);
+       const _b = document.querySelector('#chatList [data-id="' + id + '"] .tlBadge'); if (_b) _b.remove();
+       showBadge(document.querySelectorAll('#chatList .tlBadge').length);
+  if (stopMsgs) stopMsgs();
+  $("chatTitle").textContent = "Conversation";
+  stopMsgs = onSnapshot(query(collection(db, "chats", id, "messages"), orderBy("createdAt")), snap => {
+    const me = auth.currentUser.uid;
+    $("chatMsgs").innerHTML = snap.docs.map(d => {
+      const m = d.data();
+      return `<div class="bubble ${m.from === me ? "me" : ""}">${esc(m.text)}</div>`;
+    }).join("");
+    $("chatMsgs").scrollTop = $("chatMsgs").scrollHeight;
+  });
+};
+window.sendChat = async function () {
+  const t = $("chatText").value.trim();
+  if (!t || !currentChat) return;
+  $("chatText").value = "";
+  try {
+    await addDoc(collection(db, "chats", currentChat, "messages"),
+      { text: t, from: auth.currentUser.uid, createdAt: serverTimestamp() });
+    await setDoc(doc(db, "chats", currentChat),
+      { lastFrom: auth.currentUser.uid, lastMsgAt: serverTimestamp() }, { merge: true });F
+  } catch (e) { console.error(e); toast("sent."); }
+};
+
+function watchList() {
+  const me = auth.currentUser;
+  stopList = onSnapshot(query(collection(db, "chats"), where("participants", "array-contains", me.uid)), snap => {
+    let total = 0;
+    $("chatList").innerHTML = snap.docs.map(d => {
+      const c = d.data();
+      const other = c.participants.find(u => u !== me.uid);
+      const last = c.lastMsgAt ? c.lastMsgAt.toMillis() : 0;
+      lastById[d.id] = last;
+      if (d.id === currentChat) localStorage.setItem("tl_seen_" + d.id, last);
+      const seen = Number(localStorage.getItem("tl_seen_" + d.id) || 0);
+      const unread = c.lastFrom && c.lastFrom !== me.uid && last > seen;
+      if (unread) total++;
+      return `<button class="wide" data-id="${esc(d.id)}" onclick="openChat(this.dataset.id)">${esc((c.names && c.names[other]) || "Chat")}${unread ? '<span class="tlBadge">new</span>' : ""}</button>`;
+    }).join("") || '<p class="small muted">No conversations yet.</p>';
+    showBadge(total);
+  });
+}
+
+onAuthStateChanged(auth, u => {
+  showBadge(0);
+  if (stopList) { stopList(); stopList = null; }
+  if (stopMsgs) { stopMsgs(); stopMsgs = null; }
+  currentChat = null;
+  $("chatMsgs").innerHTML = "";
+  if (u) watchList();
+});
+</script>
+<script type="module">
+import { getApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, getDocs, query, orderBy, doc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+const app = getApp("tradeliftAdmin");
+const db = getFirestore(app);
+const auth = getAuth(app);
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const ADMINS = ["shiruwanjiru821@gmail.com", "shemkinoti81@gmail.com"];
+let chatData = {};
+
+document.querySelector("#admin .panel").insertAdjacentHTML("beforeend",
+  '<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">' +
+  '<h4>All chats (administrators only)</h4>' +
+  '<button class="primary" onclick="loadAllChats()">Show all chats</button>' +
+  '<div id="allChats"></div><div id="allMsgs"></div>');
+
+
+window.loadAllChats = async function () {
+  const u = auth.currentUser;
+  if (!u || !ADMINS.includes((u.email || "").toLowerCase())) { toast("Administrators only."); return; }
+  try {
+    const snap = await getDocs(collection(db, "chats"));
+    chatData = {};
+    snap.docs.forEach(d => chatData[d.id] = d.data());
+    $("allChats").innerHTML = snap.docs.map(d => {
+      const names = Object.values(d.data().names || {}).join(" & ");
+      return `<div style="display:flex;gap:8px;align-items:center"><button class="wide" style="flex:1" data-id="${esc(d.id)}" onclick="viewChat(this.dataset.id)">${esc(names || d.id)}</button><button class="wide" style="width:auto;margin:0;padding:6px 12px;background:#c62828" data-id="${esc(d.id)}" onclick="deleteChat(this.dataset.id)">Delete</button></div>`;
+    }).join("") || '<p class="muted">No chats yet.</p>';
+  } catch (e) { console.error(e); toast("Could not load chats. Check the Firebase rules."); }
+};
+window.viewChat = async function (id) {
+  try {
+    const snap = await getDocs(query(collection(db, "chats", id, "messages"), orderBy("createdAt")));
+    const names = (chatData[id] && chatData[id].names) || {};
+    $("allMsgs").innerHTML = '<h4>Messages</h4>' + (snap.docs.map(d => {
+      const m = d.data();
+      return `<div class="bubble"><b class="small">${esc(names[m.from] || "User")}</b><br>${esc(m.text)}</div>`;
+    }).join("") || '<p class="muted">No messages yet.</p>');
+  } catch (e) { console.error(e); toast("Could not load messages."); }
+};
+window.deleteChat = async function (id) {
+  const u = auth.currentUser;
+  if (!u || !ADMINS.includes((u.email || "").toLowerCase())) { toast("Administrators only."); return; }
+  if (!confirm("Delete this chat and all its messages?")) return;
+  try {
+    const msgs = await getDocs(collection(db, "chats", id, "messages"));
+    for (const m of msgs.docs) await deleteDoc(m.ref);
+    await deleteDoc(doc(db, "chats", id));
+    $("allMsgs").innerHTML = "";
+    toast("Chat deleted.");
+    await loadAllChats();
+  } catch (e) { console.error(e); toast("Could not delete chat. Check the Firebase rules."); }
+};
+</script>
+<script type="module">
+import { getApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, addDoc, getDocs, deleteDoc, doc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+const db = getFirestore(getApp("tradeliftAdmin"));
+const auth = getAuth(getApp("tradeliftAdmin"));
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ADMINS = ["shiruwanjiru821@gmail.com", "shemkinoti81@gmail.com"];
+const baseCats = cats.slice();
+let extra = [];
+let hidden = [];
+window.toggleCategoryList = function () {
+  const box = $("categoryList");
+  const btn = $("categoryArrow");
+  box.hidden = !box.hidden;
+  btn.textContent = box.hidden ? "▶" : "▼";
+};
+
+function applyCategories() {
+  const sel = $("pcat");
+  Array.from(sel.options).forEach(o => { if (o.dataset.extra) o.remove(); });
+  const other = Array.from(sel.options).find(o => o.text === "Other");
+  extra.forEach(c => { const o = new Option(c.name, c.name); o.dataset.extra = "1"; sel.add(o, other || null); });
+  cats.length = 0;
+Array.from(sel.options).forEach(o => { if (hidden.includes(o.text)) o.remove(); });
+cats.push(...baseCats.slice(0, -1).filter(c => c === "All" || !hidden.includes(c)), ...extra.map(c => c.name), "Other");
+    renderChips();
+  $("categoryList").innerHTML =
+  baseCats.filter(c => c !== "Other" && c !== "All" && !hidden.includes(c)).map(c =>
+             `<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)">
+                <span>${esc(c)}</span>
+                <button data-name="${esc(c)}" onclick="deleteDefaultCategory(this.dataset.name)" style="color:#b42318">Delete</button>
+         </div>`
+     ).join("") +
+    extra.map(c =>
+    `<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)">
+      <span>${esc(c.name)}</span>
+      <button onclick="deleteCategory('${c.id}')" style="color:#b42318">Delete</button>
+    </div>`
+  ).join("");
+}
+
+async function loadCategories() {
+  try {
+    const snap = await getDocs(collection(db, "categories"));
+    extra = snap.docs.map(d => ({ id: d.id, ...d.data() }))
+      .sort((a, b) => (a.createdAt?.seconds || 0) - (b.createdAt?.seconds || 0));
+const hs = await getDocs(collection(db, "hiddenCategories"));
+hidden = hs.docs.map(d => d.data().name);
+    applyCategories();
+  } catch (e) { console.error(e); }
+}
+
+window.addNewCategory = async function () {
+  const u = auth.currentUser;
+  if (!u || !ADMINS.includes((u.email || "").toLowerCase())) { toast("Administrators only."); return; }
+  const name = $("newCategory").value.trim();
+  if (!name) { toast("Type a category name first."); return; }
+  if ([...baseCats, ...extra.map(c => c.name)].some(c => c.toLowerCase() === name.toLowerCase())) {
+    toast("That category already exists."); return;
+  }
+  try {
+    await addDoc(collection(db, "categories"), { name, createdAt: serverTimestamp() });
+    $("newCategory").value = "";
+    toast("Category added.");
+    await loadCategories();
+  } catch (e) { console.error(e); toast("Could not add. Check the Firebase rules."); }
+};
+
+window.deleteCategory = async function (id) {
+  if (!confirm("Delete this category?")) return;
+  try { await deleteDoc(doc(db, "categories", id)); toast("Category deleted."); await loadCategories(); }
+  catch (e) { console.error(e); toast("Could not delete."); }
+};
+
+window.deleteDefaultCategory = async function (name) {
+  const u = auth.currentUser;
+  if (!u || !ADMINS.includes((u.email || "").toLowerCase())) { toast("Administrators only."); return; }
+  if (!confirm('Delete "' + name + '"?')) return;
+  try {
+    await addDoc(collection(db, "hiddenCategories"), { name, createdAt: serverTimestamp() });
+    toast("Category deleted.");
+    await loadCategories();
+  } catch (e) { console.error(e); toast("Could not delete. Check the Firebase rules."); }
+};
+loadCategories();
+</script>
+<div id="howToBuy" class="modalBg hidden">
+  <div class="modal">
+    <h2 style="margin-top:0">How to buy on TradeLift 🛒</h2>
+    <p><b>Step 1:</b> Find the product you want.</p>
+    <p><b>Step 2:</b> Tap <b>"Chat in app"</b> or <b>"View product & contact seller"</b> to talk to the seller.</p>
+    <p><b>Step 3:</b> Agree on the price and how you will get the product.</p>
+    <p><b>Step 4:</b> Pay the seller with M-Pesa. Keep the M-Pesa SMS as proof.</p>
+    <p><b>Step 5:</b> The seller sends or hands over the product to you. 🎉</p>
+    <p class="small muted">Tip: only pay after you have confirmed the product with the seller.</p>
+    <button class="primary" style="width:100%" onclick="closeHowToBuy()">Got it</button>
+  </div>
+</div>
+<script>
+window.showHowToBuy = function (profile) {
+  if (!profile || profile.role !== "Buyer") return;
+  if (sessionStorage.getItem("howSeen")) return;
+  document.getElementById("howToBuy").classList.remove("hidden");
+  sessionStorage.setItem("howSeen", "1");
+};
+window.closeHowToBuy = function () {
+  document.getElementById("howToBuy").classList.add("hidden");
+};
+</script>
+</body>
+</html>
+<script>
+<script>
+  const slides = document.querySelectorAll('.slide');
+  let i = 0;
+  setInterval(() => {
+    slides[i].classList.remove('active');
+    i = (i + 1) % slides.length;
+    slides[i].classList.add('active');
+  }, 4000);
+</script>
+<div id="infoOverlay" style="display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,.7); z-index:99999; align-items:center; justify-content:center; padding:16px;">
+  <div style="background:#fff; color:#222; border-radius:12px; max-width:420px; width:100%; max-height:80vh; overflow-y:auto; padding:18px; font-size:14px; line-height:1.6;">
+    <div id="infoBody"></div>
+    <button type="button" onclick="closeInfo()" style="margin-top:14px; width:100%; padding:10px; border:0; border-radius:8px; background:#0a7d3b; color:#fff; font-weight:bold;">Close</button>
+  </div>
+</div>
+
+<div id="page-about" style="display:none;">
+  <h3>About Us</h3>
+  <p>TradeLift Limited is an online marketplace that connects buyers and sellers. Trading made easy.</p>
+  <a href="https://wa.me/254105339063?text=Hello%20TradeLift" target="_blank" style="display:block; margin:8px 0; padding:12px; background:#25D366; color:#fff; text-align:center; border-radius:8px; text-decoration:none; font-weight:bold;">Chat with us on WhatsApp</a>
+</div>
+
+<div id="page-contact" style="display:none;">
+  <h3>Contact Us</h3>
+  <p>Tap a button to chat with us on WhatsApp or send an email.</p>
+  <a href="https://wa.me/254105339063?text=Hello%20TradeLift" target="_blank" style="display:block; margin:8px 0; padding:12px; background:#25D366; color:#fff; text-align:center; border-radius:8px; text-decoration:none; font-weight:bold;">WhatsApp 1: 0105339063</a>
+  <a href="https://wa.me/254754740313?text=Hello%20TradeLift" target="_blank" style="display:block; margin:8px 0; padding:12px; background:#25D366; color:#fff; text-align:center; border-radius:8px; text-decoration:none; font-weight:bold;">WhatsApp 2: 0754740313</a>
+  <a href="mailto:shiruwanjiru821@gmail.com" style="display:block; margin:8px 0; padding:12px; background:#0a7d3b; color:#fff; text-align:center; border-radius:8px; text-decoration:none; font-weight:bold;">Email 1: shiruwanjiru821@gmail.com</a>
+  <a href="mailto:shemkinoti81@gmail.com" style="display:block; margin:8px 0; padding:12px; background:#0a7d3b; color:#fff; text-align:center; border-radius:8px; text-decoration:none; font-weight:bold;">Email 2: shemkinoti81@example.com</a>
+</div>
+
+<div id="page-privacy" style="display:none;">
+  <h3>Privacy Policy</h3>
+  <ul style="padding-left:20px;">
+    <li>TradeLift aims to handle your information responsibly.</li>
+    <li>Your details are used only to run your account and verify sellers.</li>
+    <li>Never share passwords, PINs or banking details in public listings or unsecured messages.</li>
+  </ul>
+</div>
+
+<div id="page-terms" style="display:none;">
+  <h3>Terms and Conditions</h3>
+  <h4>1. About TradeLift</h4>
+  <ul style="padding-left:20px;"><li>An online marketplace that connects buyers and sellers.</li><li>Currently a website, with more features possible later.</li></ul>
+  <h4>2. User Registration</h4>
+  <ul style="padding-left:20px;"><li>Give accurate information.</li><li>Keep your account secure.</li><li>You are responsible for activity on your account.</li></ul>
+  <h4>3. Seller Verification</h4>
+  <ul style="padding-left:20px;"><li>The administrator manually approves or rejects requests.</li><li>Submitting a request does not guarantee approval.</li><li>Verification does not guarantee a seller is trustworthy or a product is genuine.</li><li>Confirm seller and product details yourself before buying.</li></ul>
+  <h4>4. Listing Products</h4>
+  <ul style="padding-left:20px;"><li>Give honest descriptions, accurate prices and genuine product information.</li><li>No illegal, prohibited, counterfeit or misleading products.</li><li>TradeLift may remove listings that break these terms.</li></ul>
+  <h4>5. Buyer Responsibilities</h4>
+  <ul style="padding-left:20px;"><li>Check descriptions, prices, delivery and seller details before buying.</li><li>Be careful when talking to sellers or paying.</li></ul>
+  <h4>6. Payments and Transactions</h4>
+  <ul style="padding-left:20px;"><li>TradeLift does not guarantee payment processing, orders, deliveries or refunds.</li><li>TradeLift does not hold payments and is not a party to deals between buyers and sellers.</li><li>Keep records of payments in case of an emergency.</li></ul>
+  <h4>7. Prohibited Activities</h4>
+  <ul style="padding-left:20px;"><li>False information or impersonation.</li><li>Fraud or scams.</li><li>Harmful software or hacking.</li><li>Misusing another user's personal information.</li><li>Unlawful activities.</li></ul>
+  <h4>8. Privacy and Personal Information</h4>
+  <ul style="padding-left:20px;"><li>Do not share passwords, PINs or banking details in public listings or unsecured messages.</li></ul>
+  <h4>9. Limitation of Liability</h4>
+  <ul style="padding-left:20px;"><li>As far as the law allows, TradeLift is not responsible for losses from transactions between users, inaccurate listings, delivery disputes or other users' actions.</li></ul>
+  <h4>10. Account Suspension</h4>
+  <ul style="padding-left:20px;"><li>Access may be restricted where there is reasonable evidence of fraud, abuse, security risks or breaking these terms.</li></ul>
+  <h4>11. Changes to These Terms</h4>
+  <ul style="padding-left:20px;"><li>Updated terms will be published on the website with a new effective date.</li></ul>
+  <h4>12. Applicable Law</h4>
+  <ul style="padding-left:20px;"><li>These terms follow the laws of Kenya, including consumer and data protection requirements.</li></ul>
+  <h4>13. Contact and Support</h4>
+  <ul style="padding-left:20px;"><li>Contact the administrator through the official WhatsApp or email on the website.</li></ul>
+  <h4>14. Acceptance of Terms</h4>
+  <ul style="padding-left:20px;"><li>By selecting "I Agree", creating an account or using TradeLift, you confirm you have read and understood these terms.</li><li>Administrators follow up on all activities.</li></ul>
+  <p style="text-align:center;"><b>Welcome to TRADELIFT LIMITED. Trading made easy.</b></p>
+</div>
+
+<script>
+function openInfo(t){
+  var src = document.getElementById('page-' + t);
+  document.getElementById('infoBody').innerHTML = src ? src.innerHTML : '';
+  document.getElementById('infoOverlay').style.display = 'flex';
+}
+function closeInfo(){
+  document.getElementById('infoOverlay').style.display = 'none';
+}
+</script>
+<div id="infoOverlay" style="display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,.7); z-index:99999; align-items:center; justify-content:center; padding:16px;">
+  <div style="background:#fff; color:#222; border-radius:12px; max-width:420px; width:100%; max-height:80vh; overflow-y:auto; padding:18px; font-size:14px; line-height:1.6;">
+    <div id="infoBody"></div>
+    <button type="button" onclick="closeInfo()" style="margin-top:14px; width:100%; padding:10px; border:0; border-radius:8px; background:#0a7d3b; color:#fff; font-weight:bold;">Close</button>
+  </div>
+</div>
+
+<div id="page-about" style="display:none;">
+  <h3>About Us</h3>
+  <p>TradeLift Limited is an online marketplace that connects buyers and sellers. Trading made easy.</p>
+  <a href="https://wa.me/254712345678?text=Hello%20TradeLift" target="_blank" style="display:block; margin:8px 0; padding:12px; background:#25D366; color:#fff; text-align:center; border-radius:8px; text-decoration:none; font-weight:bold;">Chat with us on WhatsApp</a>
+</div>
+
+<div id="page-contact" style="display:none;">
+  <h3>Contact Us</h3>
+  <p>Tap a button to chat with us on WhatsApp or send an email.</p>
+  <a href="https://wa.me/254712345678?text=Hello%20TradeLift" target="_blank" style="display:block; margin:8px 0; padding:12px; background:#25D366; color:#fff; text-align:center; border-radius:8px; text-decoration:none; font-weight:bold;">WhatsApp 1: 0712 345 678</a>
+  <a href="https://wa.me/254798765432?text=Hello%20TradeLift" target="_blank" style="display:block; margin:8px 0; padding:12px; background:#25D366; color:#fff; text-align:center; border-radius:8px; text-decoration:none; font-weight:bold;">WhatsApp 2: 0798 765 432</a>
+  <a href="mailto:first@example.com" style="display:block; margin:8px 0; padding:12px; background:#0a7d3b; color:#fff; text-align:center; border-radius:8px; text-decoration:none; font-weight:bold;">Email 1: first@example.com</a>
+  <a href="mailto:second@example.com" style="display:block; margin:8px 0; padding:12px; background:#0a7d3b; color:#fff; text-align:center; border-radius:8px; text-decoration:none; font-weight:bold;">Email 2: second@example.com</a>
+</div>
+
+<div id="page-privacy" style="display:none;">
+  <h3>Privacy Policy</h3>
+  <ul style="padding-left:20px;">
+    <li>TradeLift aims to handle your information responsibly.</li>
+    <li>Your details are used only to run your account and verify sellers.</li>
+    <li>Never share passwords, PINs or banking details in public listings or unsecured messages.</li>
+  </ul>
+</div>
+
+<div id="page-terms" style="display:none;">
+  <h3>Terms and Conditions</h3>
+  <h4>1. About TradeLift</h4>
+  <ul style="padding-left:20px;"><li>An online marketplace that connects buyers and sellers.</li><li>Currently a website, with more features possible later.</li></ul>
+  <h4>2. User Registration</h4>
+  <ul style="padding-left:20px;"><li>Give accurate information.</li><li>Keep your account secure.</li><li>You are responsible for activity on your account.</li></ul>
+  <h4>3. Seller Verification</h4>
+  <ul style="padding-left:20px;"><li>The administrator manually approves or rejects requests.</li><li>Submitting a request does not guarantee approval.</li><li>Verification does not guarantee a seller is trustworthy or a product is genuine.</li><li>Confirm seller and product details yourself before buying.</li></ul>
+  <h4>4. Listing Products</h4>
+  <ul style="padding-left:20px;"><li>Give honest descriptions, accurate prices and genuine product information.</li><li>No illegal, prohibited, counterfeit or misleading products.</li><li>TradeLift may remove listings that break these terms.</li></ul>
+  <h4>5. Buyer Responsibilities</h4>
+  <ul style="padding-left:20px;"><li>Check descriptions, prices, delivery and seller details before buying.</li><li>Be careful when talking to sellers or paying.</li></ul>
+  <h4>6. Payments and Transactions</h4>
+  <ul style="padding-left:20px;"><li>TradeLift does not guarantee payment processing, orders, deliveries or refunds.</li><li>TradeLift does not hold payments and is not a party to deals between buyers and sellers.</li><li>Keep records of payments in case of an emergency.</li></ul>
+  <h4>7. Prohibited Activities</h4>
+  <ul style="padding-left:20px;"><li>False information or impersonation.</li><li>Fraud or scams.</li><li>Harmful software or hacking.</li><li>Misusing another user's personal information.</li><li>Unlawful activities.</li></ul>
+  <h4>8. Privacy and Personal Information</h4>
+  <ul style="padding-left:20px;"><li>Do not share passwords, PINs or banking details in public listings or unsecured messages.</li></ul>
+  <h4>9. Limitation of Liability</h4>
+  <ul style="padding-left:20px;"><li>As far as the law allows, TradeLift is not responsible for losses from transactions between users, inaccurate listings, delivery disputes or other users' actions.</li></ul>
+  <h4>10. Account Suspension</h4>
+  <ul style="padding-left:20px;"><li>Access may be restricted where there is reasonable evidence of fraud, abuse, security risks or breaking these terms.</li></ul>
+  <h4>11. Changes to These Terms</h4>
+  <ul style="padding-left:20px;"><li>Updated terms will be published on the website with a new effective date.</li></ul>
+  <h4>12. Applicable Law</h4>
+  <ul style="padding-left:20px;"><li>These terms follow the laws of Kenya, including consumer and data protection requirements.</li></ul>
+  <h4>13. Contact and Support</h4>
+  <ul style="padding-left:20px;"><li>Contact the administrator through the official WhatsApp or email on the website.</li></ul>
+  <h4>14. Acceptance of Terms</h4>
+  <ul style="padding-left:20px;"><li>By selecting "I Agree", creating an account or using TradeLift, you confirm you have read and understood these terms.</li><li>Administrators follow up on all activities.</li></ul>
+  <p style="text-align:center;"><b>Welcome to TRADELIFT LIMITED. Trading made easy.</b></p>
+</div>
+
+<script>
+function openInfo(t){
+  var src = document.getElementById('page-' + t);
+  document.getElementById('infoBody').innerHTML = src ? src.innerHTML : '';
+  document.getElementById('infoOverlay').style.display = 'flex';
+}
+function closeInfo(){
+  document.getElementById('infoOverlay').style.display = 'none';
+}
+</script>
+<div id="pageBox" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.6);z-index:99999;align-items:center;justify-content:center;">
+  <div style="background:#fff;color:#222;width:90%;max-width:400px;border-radius:12px;padding:20px;">
+    <h2 id="pageTitle"></h2>
+    <div id="pageBody"></div>
+    <button onclick="closePage()" style="margin-top:16px;padding:10px 16px;border:none;border-radius:8px;background:#0b7a4b;color:#fff;cursor:pointer;">Close</button>
+  </div>
+</div>
+<script>
+function getList(k){try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return []}}
+function addToList(k,item){var l=getList(k);l.unshift(item);localStorage.setItem(k,JSON.stringify(l));}
+function addNotification(text){addToList('tl_notifs',{name:text,price:new Date().toLocaleString()});}
+
+function findUser(){
+  var names=['currentUser','user','loggedInUser','session','me','profile','account','authUser'];
+  for(var n=0;n<names.length;n++){
+    try{
+      var g=window[names[n]];
+      if(g&&typeof g==='object'){
+        var gu=g.user||g;
+        if(gu.email||gu.name||gu.fullName||gu.role){return gu;}
+      }
+    }catch(e){}
+  }
+  var best=null;
+  var stores=[sessionStorage,localStorage];
+  for(var s=0;s<stores.length;s++){
+    for(var i=0;i<stores[s].length;i++){
+      var k=stores[s].key(i);
+      if(k.indexOf('tl_')===0)continue;
+      try{
+        var o=JSON.parse(stores[s].getItem(k));
+        if(o&&!Array.isArray(o)&&typeof o==='object'){
+          var u=o.user||o.currentUser||o;
+          if(u&&(u.email||u.name||u.fullName)){
+            if(u.role||u.type||u.accountType||u.userType){return u;}
+            if(!best){best=u;}
+          }
+        }
+      }catch(e){}
+    }
+  }
+  return best;
+}
+function openPage(name){
+if (name === 'My listings') setTimeout(function(){ window.loadMyListings(); }, 0);
+  var info={
+    'Profile':'',
+    'My orders':'You have no orders yet. Items you buy will appear here.',
+    'My listings':'Products you are selling will appear here. Tap Sell to add one.',
+    'Saved items':'Tap the heart on a product to save it. It will appear here.',
+    'Notifications':'No new notifications.',
+    'Settings':'Notifications: On<br>Language: English<br>Currency: KSH',
+    'Help':'Need help? Email <a href="mailto:tradelift54@gmail.com" style="color:#0b7a4b;font-weight:bold;">tradelift54@gmail.com</a> or use Chat to message a seller.',
+    'Terms & Privacy':'We collect only the data needed to run your account and never sell it. Your data is handled under the Kenya Data Protection Act.'
+  };
+  if(name==='Profile'){
+    var u=findUser();
+    if(u){
+    info['Profile']='Name: '+(u.name||'-')+'<br>Email: '+(u.email||'-')+'<br>Phone: '+(u.phone||'-')+'<br>Business: '+(u.business||'-')+'<br>Account type: '+(u.role||'Buyer');
+         }else{
+      info['Profile']='Please sign in to see your profile.';
+    }
+  }
+  var keys={'My listings':'tl_listings','Saved items':'tl_saved','Notifications':'tl_notifs','My orders':'tl_orders'};
+  var body=info[name];
+  if(keys[name]){
+    var l=getList(keys[name]);
+    if(l.length){
+      body=l.map(function(p){
+var rm=(name==='Saved items')?' <button onclick="removeSaved(\''+String(p.name).replace(/'/g,"\\'")+'\')" style="float:right;border:0;background:#c62828;color:#fff;border-radius:6px;padding:4px 10px;cursor:pointer">Remove</button>':'';
+return '<div style="padding:8px 0;border-bottom:1px solid #ddd">'+rm+'<b>'+p.name+'</b><br>'+p.price+'</div>';
+      }).join('');
+    }
+  }
+  var tl=document.getElementById('tlMyListings');document.getElementById('pageTitle').innerText=(name==='My listings'&&tl)?tl.textContent:name;
+  document.getElementById('pageBody').innerHTML=body;
+  document.getElementById('menu').style.display='none';
+  document.getElementById('pageBox').style.display='flex';
+}
+
+function removeSaved(n){
+  var kept=getList('tl_saved').filter(function(x){return x.name!==n;});
+  localStorage.setItem('tl_saved',JSON.stringify(kept));
+  openPage('Saved items');
+  var box=document.getElementById('products');
+  if(box&&window.renderProducts)renderProducts();
+}
+function closePage(){document.getElementById('pageBox').style.display='none';}
+window.tlSyncSaved=function(list){
+  try{
+    var names=list.map(function(p){return String(p.name).trim().toLowerCase();});
+    var saved=getList('tl_saved');
+    var kept=saved.filter(function(s){
+      return names.indexOf(String(s.name).trim().toLowerCase())!==-1;
+    });
+    if(kept.length!==saved.length){
+      localStorage.setItem('tl_saved',JSON.stringify(kept));
+    }
+  }catch(e){}
+};
+
+function cardInfo(card){
+  var t=card.querySelector('b,h3,h4,h2,strong');
+  var name=t?t.textContent.trim():card.textContent.trim().split('\n')[0].slice(0,40);
+  var m=card.textContent.match(/(KES|KSh|Ksh)\s?[\d,]+/i);
+  return {name:name,price:m?m[0]:''};
+}
+
+function addButtons(){
+  var box=document.getElementById('products');
+  if(!box)return;
+  for(var i=0;i<box.children.length;i++){
+    var card=box.children[i];
+    if(card.getAttribute('data-tl'))continue;
+    card.setAttribute('data-tl','1');
+    var bar=document.createElement('div');
+    bar.style.cssText='display:flex;gap:8px;margin-top:8px;';
+    var heart=document.createElement('button');
+var _n=cardInfo(card).name;
+    var _isSaved=getList('tl_saved').some(function(x){return x.name===_n;});
+    heart.textContent=_isSaved?'♥ Saved':'♡ Save';
+    heart.style.cssText='padding:8px 12px;border:1px solid #0b7a4b;border-radius:8px;background:none;color:#0b7a4b;cursor:pointer;';
+    heart.onclick=function(e){
+      e.stopPropagation();
+      var c=this.parentNode.parentNode,p=cardInfo(c);
+      var saved=getList('tl_saved');
+      if(saved.some(function(x){return x.name===p.name;})){
+        var kept=saved.filter(function(x){return x.name!==p.name;});
+        localStorage.setItem('tl_saved',JSON.stringify(kept));
+        this.textContent='♡ Save';
+        toast('Removed from Saved items');
+      }else{
+        addToList('tl_saved',p);
+        this.textContent='♥ Saved';
+        toast('Saved!');
+      }
+    };
+
+    var buy=document.createElement('button');
+    buy.textContent='Buy';
+    buy.style.cssText='padding:8px 12px;border:none;border-radius:8px;background:#0b7a4b;color:#fff;cursor:pointer;';
+    buy.onclick=function(e){
+      e.stopPropagation();
+      var c=this.parentNode.parentNode,p=cardInfo(c);
+      if(!confirm('Buy '+p.name+'?'))return;
+      addToList('tl_orders',{name:p.name,price:p.price+' - '+new Date().toLocaleDateString()});
+      addNotification('Your order for "'+p.name+'" was placed.');
+      alert('Order placed. See it under My orders.');
+    };
+    bar.appendChild(heart);bar.appendChild(buy);
+    card.appendChild(bar);
+  }
+}
+setInterval(addButtons,1000);
+
+if(typeof saveProduct==='function'){
+  var _origSave=saveProduct;
+  saveProduct=function(){
+    var n=document.getElementById('pname').value;
+    var p=document.getElementById('pprice').value;
+    var result=_origSave.apply(this,arguments);
+    if(n&&p){
+      addToList('tl_listings',{name:n,price:'KES '+p});
+      addNotification('Your listing "'+n+'" was added.');
+    }
+    return result;
+  };
+}
+</script>
+<script type="module">
+import { initializeApp, getApps, getApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getFirestore, collection, addDoc, getDocs, getDoc, doc, query, where, orderBy, limit, updateDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const cfg = {
+  apiKey: "AIzaSyC8yCvOZF_eIzNA1WoGrju9vUlFmax4WIY",
+  authDomain: "tradelift-425ce.firebaseapp.com",
+  projectId: "tradelift-425ce",
+  storageBucket: "tradelift-425ce.firebasestorage.app",
+  messagingSenderId: "896060730022",
+  appId: "1:896060730022:web:e50d9990fa25208deaa267"
+};
+const app = getApp("tradeliftAdmin");
+const auth = getAuth(app);
+const db = getFirestore(app);
+let me = null, myProfile = null, productsCache = null;
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function phoneIntl(p){var d=String(p||'').replace(/\D/g,'');if(d.indexOf('254')===0)return d;if(d.charAt(0)==='0')return '254'+d.slice(1);if(d.length===9)return '254'+d;return d;}
+function ago(ts){if(!ts||!ts.seconds)return 'just now';var s=Math.floor(Date.now()/1000-ts.seconds);if(s<60)return 'just now';if(s<3600)return Math.floor(s/60)+' min ago';if(s<86400)return Math.floor(s/3600)+' hrs ago';return Math.floor(s/86400)+' days ago';}
+function showBox(title,html){
+  document.getElementById('pageTitle').innerText=title;
+  document.getElementById('pageBody').innerHTML=html;
+  document.getElementById('menu').style.display='none';
+  document.getElementById('pageBox').style.display='flex';
+}
+function fbCardInfo(card){
+  var t=card.querySelector('b,h3,h4,h2,strong');
+  var name=t?t.textContent.trim():card.textContent.trim().split('\n')[0].slice(0,40);
+  var m=card.textContent.match(/(KES|KSh|Ksh)\s?[\d,]+/i);
+  return {name:name,price:m?m[0]:''};
+}
+
+onAuthStateChanged(auth,async function(u){
+  me=u;myProfile=null;
+  if(u){try{var s=await getDoc(doc(db,'users',u.uid));if(s.exists())myProfile=s.data();}catch(e){}}
+  addSellerMenu();
+});
+
+function addSellerMenu(){
+  var menu=document.getElementById('menu');if(!menu)return;
+  var ml=document.getElementById('tlMyListings');if(ml){var isAd=!!me&&['shiruwanjiru821@gmail.com','shemkinoti81@gmail.com'].indexOf(me.email)>-1;ml.textContent=((me&&myProfile&&myProfile.role==='Seller')||isAd)?'My listings':'All products';ml.style.display='block';}
+  var ex=document.getElementById('tlSellerItem');
+  if(me&&myProfile&&myProfile.role==='Seller'){
+    if(!ex){
+      var a=document.createElement('a');
+      a.id='tlSellerItem';a.href='#';a.textContent='Orders received';
+      a.style.cssText='display:block;padding:12px 16px;color:#222;text-decoration:none;';
+      a.onclick=function(e){e.preventDefault();window.openPage('Orders received');};
+      menu.appendChild(a);
+    }
+  }else if(ex){ex.remove();}
+}
+
+const origOpen=window.openPage;
+window.openPage=function(name){
+  if(name==='My orders')return myOrders();
+  if(name==='Orders received')return sellerOrders();
+  return origOpen(name);
+};
+
+async function myOrders(){
+  if(!me){showBox('My orders','Please sign in to see your orders.');return;}
+  showBox('My orders','Loading...');
+  try{
+    var snap=await getDocs(query(collection(db,'orders'),where('buyerId','==',me.uid)));
+    var rows=snap.docs.map(function(d){return {id:d.id,o:d.data()};}).sort(function(a,b){return ((b.o.createdAt&&b.o.createdAt.seconds)||0)-((a.o.createdAt&&a.o.createdAt.seconds)||0);});
+    if(!rows.length){showBox('My orders','You have no orders yet.');return;}
+    showBox('My orders',rows.map(function(r){
+      var o=r.o;
+      var tick=o.status==='Received'
+        ?'<b style="color:#0b7a4b">✓ You received this order</b>'
+        :'<button data-got="'+esc(r.id)+'" style="margin-top:6px;padding:8px 12px;border:0;border-radius:8px;background:#0b7a4b;color:#fff;cursor:pointer">Yes, I have received my order</button>';
+      return '<div style="padding:8px 0;border-bottom:1px solid #ddd"><b>'+esc(o.productName)+'</b><br>'+esc(o.price)+'<br>Status: <b>'+esc(o.status)+'</b> · '+ago(o.createdAt)+'<br>'+tick+'</div>';
+    }).join(''));
+    document.getElementById('pageBody').querySelectorAll('button[data-got]').forEach(function(btn){
+      btn.onclick=async function(){
+        if(!confirm('Have you received this order?'))return;
+        var id=btn.getAttribute('data-got');
+        try{await updateDoc(doc(db,'orders',id),{status:'Received',receivedAt:serverTimestamp()});}
+        catch(e){alert('Could not update: '+e.message);return;}
+        try{
+          var row=rows.find(function(r){return r.id===id;});
+          if(row.o.publicId)await updateDoc(doc(db,'publicOrders',row.o.publicId),{done:true,doneAt:serverTimestamp()});
+        }catch(e){console.error(e);}
+        myOrders();loadFeed();
+      };
+    });
+  }catch(e){showBox('My orders','Could not load orders: '+esc(e.message));}
+}
+async function sellerOrders(){
+  if(!me){showBox('Orders received','Please sign in.');return;}
+  showBox('Orders received','Loading...');
+  try{
+    var snap=await getDocs(query(collection(db,'orders'),where('sellerId','==',me.uid)));
+    var rows=snap.docs.map(function(d){return {id:d.id,o:d.data()};}).sort(function(a,b){return ((b.o.createdAt&&b.o.createdAt.seconds)||0)-((a.o.createdAt&&a.o.createdAt.seconds)||0);});
+    if(!rows.length){showBox('Orders received','No orders yet. When a buyer orders your product, it will appear here.');return;}
+    var bs='display:inline-block;margin:6px 6px 0 0;padding:8px 12px;border-radius:8px;border:none;color:#fff;text-decoration:none;cursor:pointer;font-size:14px;';
+    showBox('Orders received',rows.map(function(r){
+      var o=r.o,ph=phoneIntl(o.buyerPhone);
+      var next=o.status==='Pending'?'Confirmed':(o.status==='Confirmed'?'Delivered':'');
+      var label=next==='Confirmed'?'Confirm':'Mark delivered';
+      return '<div style="padding:10px 0;border-bottom:1px solid #ddd"><b>'+esc(o.productName)+'</b> · '+esc(o.price)+
+        '<br>Buyer: '+esc(o.buyerName)+'<br>Phone: '+esc(o.buyerPhone)+'<br>Status: <b>'+esc(o.status)+'</b> · '+ago(o.createdAt)+'<br>'+
+        '<a href="tel:+'+esc(ph)+'" style="'+bs+'background:#0b7a4b;">Call</a>'+
+        '<a href="https://wa.me/'+esc(ph)+'?text='+encodeURIComponent('Hello, about your order for '+o.productName)+'" target="_blank" style="'+bs+'background:#25d366;">WhatsApp</a>'+
+        (next?'<button data-id="'+esc(r.id)+'" data-next="'+next+'" style="'+bs+'background:#444;">'+label+'</button>':'')+'</div>';
+    }).join(''));
+    document.getElementById('pageBody').querySelectorAll('button[data-id]').forEach(function(b){
+      b.onclick=async function(){
+        try{await updateDoc(doc(db,'orders',b.getAttribute('data-id')),{status:b.getAttribute('data-next')});sellerOrders();}
+        catch(e){alert('Could not update: '+e.message);}
+      };
+    });
+  }catch(e){showBox('Orders received','Could not load orders: '+esc(e.message));}
+}
+
+async function findProduct(name){
+  var lc=name.trim().toLowerCase();
+  function look(){return productsCache.find(function(p){return Object.keys(p).some(function(k){var v=p[k];return typeof v==='string'&&v.trim().toLowerCase()===lc;});});}
+  if(!productsCache){var s=await getDocs(collection(db,'products'));productsCache=s.docs.map(function(d){var x=d.data();x.id=d.id;return x;});}
+  var f=look();
+  if(!f){var s2=await getDocs(collection(db,'products'));productsCache=s2.docs.map(function(d){var x=d.data();x.id=d.id;return x;});f=look();}
+  return f;
+}
+
+async function placeOrder(card){
+  try{
+    if(!me){alert('Please sign in to place an order.');return;}
+    var info=fbCardInfo(card);
+    var p=await findProduct(info.name);
+    if(!p||!p.sellerId){alert('Sorry, this product has no seller attached yet, so it cannot be ordered.');return;}
+    if(p.sellerId===me.uid){alert('This is your own product.');return;}
+    try{var mine=await getDocs(query(collection(db,'orders'),where('buyerId','==',me.uid)));var dup=mine.docs.some(function(d){var o=d.data();return o.productName===info.name&&o.status!=='Received';});if(dup){alert('You already ordered '+info.name+'. See it under My orders.');return;}}catch(e){}
+    if(!confirm('Order '+info.name+'?'))return;
+    var phone=myProfile&&(myProfile.phone||myProfile.phoneNumber||myProfile.mobile||myProfile.tel);
+    if(!phone){phone=prompt('Your phone number, so the seller can contact you:');if(!phone)return;}
+    var buyerName=(myProfile&&(myProfile.name||myProfile.fullName))||me.displayName||me.email;
+    var price=info.price||(p.price?('KES '+p.price):'');
+    var pub=await addDoc(collection(db,'publicOrders'),{product:info.name,price:price,createdAt:serverTimestamp()});
+await addDoc(collection(db,'orders'),{productName:info.name,price:price,buyerId:me.uid,sellerId:p.sellerId,buyerName:buyerName,buyerPhone:phone,status:'Pending',createdAt:serverTimestamp(),publicId:pub.id});
+    alert('Order placed. The seller will contact you. See it under My orders.');
+    loadFeed();
+  }catch(e){alert('Could not place order: '+e.message);}
+}
+
+setInterval(function(){
+  var box=document.getElementById('products');if(!box)return;
+  var seller=myProfile&&myProfile.role==='Seller';
+  box.querySelectorAll('button').forEach(function(b){
+    var t=b.textContent.trim();
+    if(t==='Buy'||t.indexOf('Save')>-1)b.style.display='';
+    if(t==='Buy'&&!b.getAttribute('data-fb')){
+      b.setAttribute('data-fb','1');
+      b.onclick=function(e){e.stopPropagation();placeOrder(b.closest('[data-tl]')||b.parentNode.parentNode);};
+    }
+  });
+},1000);
+setInterval(function(){
+  var box=document.getElementById('products');if(!box)return;
+  box.querySelectorAll('button').forEach(function(b){
+    if(b.textContent.trim()==='Buy'&&!b.getAttribute('data-fb')){
+      b.setAttribute('data-fb','1');
+      b.onclick=function(e){e.stopPropagation();placeOrder(b.closest('[data-tl]')||b.parentNode.parentNode);};
+    }
+  });
+},1000);
+
+async function loadFeed(){
+  var box=document.getElementById('products');if(!box)return;
+  var strip=document.getElementById('tlFeed');
+  if(!strip){
+    strip=document.createElement('div');strip.id='tlFeed';
+    strip.style.cssText='margin:8px 0;padding:10px 12px;border-radius:10px;background:rgba(11,122,75,.15);font-size:14px;';
+    box.parentNode.insertBefore(strip,box);
+  }
+  try{
+    var snap=await getDocs(query(collection(db,'publicOrders'),orderBy('createdAt','desc'),limit(20)));
+var docs=snap.docs.filter(function(d){var x=d.data();if(x.done)return false;var t=x.createdAt;return !t||!t.seconds||(Date.now()/1000-t.seconds)<86400;}).slice(0,3);
+if(!docs.length){strip.style.display='none';return;}
+strip.style.display='block';
+    strip.innerHTML='🔥 <b>Recent orders</b><br>'+docs.map(function(d){var x=d.data();return 'Someone ordered <b>'+esc(x.product)+'</b> '+esc(x.price)+' · '+ago(x.createdAt);}).join('<br>');
+  }catch(e){}
+}
+loadFeed();setInterval(loadFeed,60000);
+</script>
+<script>
+document.addEventListener("click", function (e) {
+  var b = e.target.closest(".chatBtn");
+  if (!b) return;
+  if (typeof window.startChat !== "function") {
+    alert("Chat code did not load. There is a mistake in the main script.");
+    return;
+  }
+  window.startChat(b.dataset.seller, b.dataset.sname);
+});
+</script>
+<script type="module">
+import { getApps } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+window.logoutUser = async function () {
+  try {
+    for (const app of getApps()) await signOut(getAuth(app));
+  } catch (e) {
+    console.error(e);
+    alert("Sign out failed: " + e.message);
+    return;
+  }
+  window.currentUser = null;
+  document.getElementById("appShell").classList.add("hidden");
+  document.getElementById("loginScreen").classList.remove("hidden");
+  document.getElementById("loginPassword").value = "";
+  window.scrollTo(0, 0);
+};
+</script>
+</body>
+</html>
+<script>
+document.addEventListener("click", async function (e) {
+  if (!e.target.closest(".join")) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  try {
+    const A = await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js");
+    const B = await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js");
+    for (const app of A.getApps()) await B.signOut(B.getAuth(app));
+  } catch (err) {
+    alert("Error: " + err.message);
+    return;
+  }
+  document.getElementById("appShell").classList.add("hidden");
+  document.getElementById("loginScreen").classList.remove("hidden");
+  window.scrollTo(0, 0);
+}, true);
+</script>
+<script type="module">
+import { getApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, getDocs } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const db = getFirestore(getApp("tradeliftAdmin"));
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+document.querySelector("#admin .panel").insertAdjacentHTML("beforeend",
+  '<hr><h4>All orders</h4><button class="primary" id="ordersBtn">Show all orders</button><div id="allOrders"></div>');
+
+document.getElementById("ordersBtn").onclick = async function () {
+  const box = document.getElementById("allOrders");
+  box.innerHTML = "Loading...";
+  try {
+    const orders = (await getDocs(collection(db, "orders"))).docs.map(d => d.data())
+      .sort((a, b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0));
+    const names = {};
+    (await getDocs(collection(db, "users"))).forEach(d => names[d.id] = d.data().name);
+    box.innerHTML = "<p>Total orders: <b>" + orders.length + "</b></p>" + orders.map(o => `
+      <div style="padding:8px 0;border-bottom:1px solid var(--line)">
+        <b>${esc(o.productName)}</b> · ${esc(o.price)}<br>
+        Buyer: ${esc(o.buyerName)} (${esc(o.buyerPhone)})<br>
+        Seller: ${esc(names[o.sellerId] || "Unknown")}<br>
+        Status: <b>${esc(o.status)}</b> · ${o.createdAt ? o.createdAt.toDate().toLocaleString() : ""}
+      </div>`).join("");
+  } catch (e) {
+    console.error(e);
+    box.textContent = "Could not load orders: " + e.message;
+  }
+};
+</script>
+<script>
+document.addEventListener("click", function (e) {
+  var b = e.target.closest("button");
+  if (!b) return;
+  var ids;
+  if (b.getAttribute("onclick") === "loadUsers()") ids = ["adminUsers"];
+  else if (b.getAttribute("onclick") === "loadAllChats()") ids = ["allChats", "allMsgs"];
+  else if (b.id === "ordersBtn") ids = ["allOrders"];
+  else return;
+
+  var open = b.dataset.open === "1";
+  ids.forEach(function (id) {
+    document.getElementById(id).style.display = open ? "none" : "";
+  });
+  b.dataset.open = open ? "0" : "1";
+  if (open) e.stopPropagation();
+}, true);
+</script>
